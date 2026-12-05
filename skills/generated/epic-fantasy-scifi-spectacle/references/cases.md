@@ -1,6 +1,6 @@
 # Case evidence
 
-This workflow is derived from 118 published Cases across 80 creators.
+This workflow is derived from 121 published Cases across 83 creators.
 
 ## Operating rule
 
