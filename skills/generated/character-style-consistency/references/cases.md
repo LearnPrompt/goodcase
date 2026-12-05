@@ -1,6 +1,6 @@
 # Case evidence
 
-This workflow is derived from 46 published Cases across 37 creators.
+This workflow is derived from 53 published Cases across 41 creators.
 
 ## Operating rule
 
@@ -167,7 +167,22 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 
 > A hyperrealistic 3D caricature of [celebrity], oversized head, exaggerated yet recognizable facial features, authentic skin pores, fine wrinkles, natural blemishes, subsurface scattering, realistic eyes, detailed hair strands, [signature outfit], [expressive pose], humorous proportions, lifelike human skin shaders, high-resolution PBR textures, photorealistic CGI rendering, cinematic studio lighting, full-body character, clean white background
 
-### E7 · 通用 AI 角色设定图生成器
+### E7 · 灰底四格少女角色参考设定图
+
+- Creator: @johnAGI168
+- Evidence: [GoodCase](https://goodcase.ai/cases/a-vertical-four-panel-character-reference-sheet-of-the-exact-same-subject-from-a6c826511029) · [finished media](https://media.goodcase.ai/cases/e9404bf5690c.jpg) · [original source](https://x.com/johnAGI168/status/2128501534057001360)
+- Summary: 人物角色卡三视图升级到这种竖版四视图📷 竖版四视图生成视频会不会效果更好呢？ 我看国内很多顶级创作者都是使用这种竖版的角色卡来生成视频。试试看效果吧！ 通用模板 prompt 👇 A vertical four-panel character reference sheet of the exact same su…
+- Prompt excerpt:
+
+> A vertical four-panel character reference sheet of the exact same subject from the attached reference image, composed as a 2x2 grid with thin clean white separation between panels, preserving 100% identical facial identity, apparent age, build, skin tone, natural age-appropriate skin texture, hair, and outfit across all four panels. Naturally complete any cropped lower-body garments or footwear to match the outfit if not fully visible in the reference, and remove any temporary handheld props or framing borders.
+>
+> TOP-LEFT PANEL (FACE FRONT) — tight chest-up front portrait from just above the crown to the upper chest, face filling most of the panel. Override any head tilt or exaggerated expression in the reference: upright level head, squared shoulders, eyes looking straight into the camera, lips closed and relaxed in a completely neutral, calm expression.
+>
+> TOP-RIGHT PANEL (FACE SIDE) — tight chest-up 45-degree side profile in the same upright neutral posture and relaxed expression, clearly showing the profile silhouette, jawline, ear, and hairline.
+>
+> BOTTOM-LEFT PANEL (BODY FRONT (HEADLESS)) — full-body front view from the shoulders down to the feet, standing straight and squared to the camera with arms relaxed at the sides, hands open, weight even across both feet. Completely headless — no head, no face, and no hair falling across the chest or shoulders. For collared or high-neck outfits, hold the collar's three-dimensional shape with an empty dark hollow ghost-mannequin opening; for open necklines, terminate the neck in a clean, flat, crisp horizontal sculptural cut at the…
+
+### E8 · 通用 AI 角色设定图生成器
 
 - Creator: @ai_lifehack55
 - Evidence: [GoodCase](https://goodcase.ai/cases/ai-5054adb51999) · [finished media](https://media.goodcase.ai/media/image/ai-5054adb51999.jpg) · [original source](https://x.com/ai_lifehack55/status/2081581961081246064)
@@ -222,15 +237,6 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 > 【06 BUILDING REFERENCE】
 > 06領域全体を、建物正面、入口、屋外広場の構造を一つの構図で確認できる、広角の外観画像1点として使用する。服装タイプと配色方向は06へ反映しない。人物の衣装色、04のテーマカラー、シート全体の差し色からも影響を受けない、中立的な建物参照とする。明るい昼の均一な自然光のもと、広い屋外広場から見た、清潔で現代的な建物正面と自動ガラス入口を描く。夜景、夕景、暖色照明、ライトアップ、強い色調演出、ホテル、レストラン、オフィスなど特定用途を強く連想させる演出は加えない。06内部も分割せず、単一画面・単一視点の1枚として構成する。コラージュ、複数ビュー、上下分割、別角度の併記を行わない。一つの連続した外壁、一つの地上階、一つの連続した地面、一つの建物…
 
-### E8 · 充满奇趣的动漫生活肖像与涂鸦阴影
-
-- Creator: @Taaruk_
-- Evidence: [GoodCase](https://goodcase.ai/cases/case-1e27ee889af9) · [finished media](https://media.goodcase.ai/media/image/case-1e27ee889af9.jpg) · [original source](https://x.com/Taaruk_/status/2080197768178720865)
-- Summary: 一个充满创意的动漫生活片段提示词：在黄金时刻的阳光下，女孩和猫咪的影子幻化为俏皮的手绘漫画涂鸦。
-- Prompt excerpt:
-
-> Wholesome anime-inspired lifestyle portrait of a {argument name="character" default="cute young woman with a short pastel-pink bob haircut"}, wearing an oversized vintage red plaid flannel shirt, baggy blue jeans, and classic canvas sneakers, interacting with a {argument name="pet" default="fluffy gray-and-white British Shorthair cat wearing a tiny plaid bandana"}. They are bathed in warm golden-hour sunlight against a clean beige wall, creating long, soft shadows. The magical twist: their shadows transform into playful hand-drawn manga doodles—the girl's shadow becomes an adorable chibi anime version of herself striking a joyful pose, while the cat's shadow becomes a funny cartoon cat waving, dancing, or reaching toward her. Pencil-sketch style with expressive line art, motion marks, hearts, stars, butterflies, and playful doodles integrated naturally into the shadows. Cozy slice-of-life aesthetic, {argument name="style" default="Studio Ghibli × modern manga illustration"}, minimalist background, soft cinematic lighting, authentic candid emotion, ultra-detailed fur, natural skin tones, dreamy atmosphere, whimsical storytelling, premium editorial photography, 50mm lens, shallow depth of field, Kodak Portra 400 colors, ultra-photorealistic, 8K, masterpiece.
-
 ## Evidence index
 
 | Case | Creator | GoodCase evidence | Finished media | Original source | Card |
@@ -241,8 +247,9 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | 3D Character Name Sculpture | @varts_works | [GoodCase](https://goodcase.ai/cases/3d-character-name-sculpture) | [Media](https://media.goodcase.ai/media/image/3d-character-name-sculpture.jpg) | [Original](https://x.com/varts_works/status/2085326754806378753) | E4 |
 | 混合 3D 矢量插画风格 | @HustleXR | [GoodCase](https://goodcase.ai/cases/3d-de7f41148805) | [Media](https://media.goodcase.ai/cases/64b6032d791a.jpg) | [Original](https://x.com/HustleXR/status/2091492763397411268) | E5 |
 | 3D 名人漫画像模板（Prompt share） | @azed_ai | [GoodCase](https://goodcase.ai/cases/3d-prompt-share-cae3793c8a66) | [Media](https://media.goodcase.ai/cases/2cb2785cd554.jpg) | [Original](https://x.com/azed_ai/status/2119383710592290824) | E6 |
-| 通用 AI 角色设定图生成器 | @ai_lifehack55 | [GoodCase](https://goodcase.ai/cases/ai-5054adb51999) | [Media](https://media.goodcase.ai/media/image/ai-5054adb51999.jpg) | [Original](https://x.com/ai_lifehack55/status/2081581961081246064) | E7 |
-| 充满奇趣的动漫生活肖像与涂鸦阴影 | @Taaruk_ | [GoodCase](https://goodcase.ai/cases/case-1e27ee889af9) | [Media](https://media.goodcase.ai/media/image/case-1e27ee889af9.jpg) | [Original](https://x.com/Taaruk_/status/2080197768178720865) | E8 |
+| 灰底四格少女角色参考设定图 | @johnAGI168 | [GoodCase](https://goodcase.ai/cases/a-vertical-four-panel-character-reference-sheet-of-the-exact-same-subject-from-a6c826511029) | [Media](https://media.goodcase.ai/cases/e9404bf5690c.jpg) | [Original](https://x.com/johnAGI168/status/2128501534057001360) | E7 |
+| 通用 AI 角色设定图生成器 | @ai_lifehack55 | [GoodCase](https://goodcase.ai/cases/ai-5054adb51999) | [Media](https://media.goodcase.ai/media/image/ai-5054adb51999.jpg) | [Original](https://x.com/ai_lifehack55/status/2081581961081246064) | E8 |
+| 充满奇趣的动漫生活肖像与涂鸦阴影 | @Taaruk_ | [GoodCase](https://goodcase.ai/cases/case-1e27ee889af9) | [Media](https://media.goodcase.ai/media/image/case-1e27ee889af9.jpg) | [Original](https://x.com/Taaruk_/status/2080197768178720865) | E— |
 | 手写备忘录食谱插画 | @AIGuideNote | [GoodCase](https://goodcase.ai/cases/case-215bdf3b4e8d) | [Media](https://media.goodcase.ai/cases/162983bde008.jpg) | [Original](https://x.com/AIGuideNote/status/2098528281293381651) | E— |
 | 奇幻涂鸦艺术自拍 | @Taaruk_ | [GoodCase](https://goodcase.ai/cases/case-346fdb4f9c0f) | [Media](https://media.goodcase.ai/media/image/case-346fdb4f9c0f.jpg) | [Original](https://x.com/Taaruk_/status/2080303309739675712) | E— |
 | 风格化武术动漫少女 | @lovimg_com | [GoodCase](https://goodcase.ai/cases/case-35a46763637e) | [Media](https://media.goodcase.ai/cases/24dce7753a27.jpg) | [Original](https://x.com/lovimg_com/status/2096954809534570766) | E— |
@@ -254,7 +261,6 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | 玻璃杯里的微缩手绘小人插画 | @MrLarus | [GoodCase](https://goodcase.ai/cases/case-7730f07ddd34) | [Media](https://media.goodcase.ai/cases/c7544278e913.jpg) | [Original](https://x.com/MrLarus/status/2120455717517984166) | E— |
 | 复古双色调编辑插画 | @HustleXR | [GoodCase](https://goodcase.ai/cases/case-7e29a0c188a4) | [Media](https://media.goodcase.ai/media/image/case-7e29a0c188a4.jpg) | [Original](https://x.com/HustleXR/status/2080180351885017314) | E— |
 | 动漫角色设定图生成器 | @ai_lifehack55 | [GoodCase](https://goodcase.ai/cases/case-805ea1d189ef) | [Media](https://media.goodcase.ai/media/image/case-805ea1d189ef.jpg) | [Original](https://x.com/ai_lifehack55/status/2080494791826268265) | E— |
-| 低角度回眸的白发剑士动漫插画 | @aimikoda | [GoodCase](https://goodcase.ai/cases/case-8d5aa04c31f1) | [Media](https://media.goodcase.ai/cases/3eb22a6b7c04.jpg) | [Original](https://x.com/aimikoda/status/2120003022080102648) | E— |
 
 ## Derivation boundary
 

@@ -1,6 +1,6 @@
 # Case evidence
 
-This workflow is derived from 28 published Cases across 19 creators.
+This workflow is derived from 30 published Cases across 19 creators.
 
 ## Operating rule
 
@@ -154,7 +154,25 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 >
 > Prompt: “Create a website for my photography studio with a gallery, pricing, reviews, and a booking form.”
 
-### E6 · 极简个人作品集与数字商店
+### E6 · Candle Shop
+
+- Creator: MotionSites
+- Evidence: [GoodCase](https://goodcase.ai/cases/candle-shop) · [finished media](https://media.goodcase.ai/cases/c177bb6d3b18.mp4) · [poster](https://media.goodcase.ai/cases/ecd9a919ff6f.webp) · [original source](https://motionsites.ai/?prompt=candle-shop)
+- Summary: 复制完整建站 Prompt 到 AI 编程工具（Cursor、v0、Claude 等）生成「Candle Shop」对应的页面区块，替换文案、品牌与素材链接即可复用。 MotionSites 免费 Prompt 案例；站点不公开创作者，归属挂 MotionSites。
+- Prompt excerpt:
+
+> # Lumen & Wick — "Forming Object" candle landing (hero + scroll panel + grid)
+>
+> Build one single-page website for a fictional premium candle house called **Lumen & Wick**. It is a fixed full-screen stage with three states: (1) a cream loading screen whose small portrait video tile grows to a full-bleed dark hero, (2) a cream rounded panel that rises over the bottom 37.5% of the hero on the first scroll, and (3) the same panel taking over the screen while two tilted photo tiles grow and straighten into an editorial photo grid. Everything is scroll-linked and reverses when scrolling back up. No other sections, no footer.
+>
+> ## 1. Media (use these exact URLs, nothing is re-hosted)
+>
+> | Asset | URL | How it is used |
+> |---|---|---|
+> | Hero video (Kling 3.0, 1276×720, 5.04 s, no sound): for ~2.1 s the jar exists only as a shimmering cloud of thousands of glowing amber particles and wax droplets in its exact shape, with particles streaming up from the rim; at ~2.4 s the flame appears first at the top, then the particles condense into solid amber glass from the rim down and the base up (~2.7–3.6 s), the cream label resolves (~3.9–4.2 s) and the candle holds still | https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261129_074232_e46c42af-f698-4426-8a68-ef2865859682.mp4 | `<video muted playsinline preload="auto">`, no loop, no autoplay attribute (started by script), object-fit cover, covers the whole stage. Plays once and holds its last frame. |
+> | Video poster (start frame: the jar made of glowing amber particles, 2688×1520) | https://images.higgs.ai/?default=1&out…
+
+### E7 · 极简个人作品集与数字商店
 
 - Creator: @shushant_l
 - Evidence: [GoodCase](https://goodcase.ai/cases/case-9d30de23150b) · [finished media](https://media.goodcase.ai/media/video/case-9d30de23150b.mp4) · [poster](https://media.goodcase.ai/media/poster/case-9d30de23150b.jpg) · [original source](https://x.com/shushant_l/status/2066868516104601790)
@@ -169,7 +187,7 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 >
 > I've built this with Lovable, and you can also build with it, or else you can build with any other AI model, LLM, or AI mobile app generation tool.
 
-### E7 · 浓缩咖啡订阅服务落地页
+### E8 · 浓缩咖啡订阅服务落地页
 
 - Creator: @nikhilbhima
 - Evidence: [GoodCase](https://goodcase.ai/cases/case-9fdee4d2d483) · [finished media](https://media.goodcase.ai/media/video/case-9fdee4d2d483.mp4) · [poster](https://media.goodcase.ai/media/poster/case-9fdee4d2d483.jpg) · [original source](https://x.com/nikhilbhima/status/2045381925553201173)
@@ -182,41 +200,6 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 >
 > "Build a landing page for a fictional espresso subscription service. Don't ask me questions. Make every typography, color, and spacing decision yourself. Single HTML file. I want to see your taste."
 
-### E8 · CodeNest Coding Platform
-
-- Creator: MotionSites
-- Evidence: [GoodCase](https://goodcase.ai/cases/codenest-coding-platform) · [finished media](https://media.goodcase.ai/cases/37c2f00731fc.gif) · [poster](https://media.goodcase.ai/cases/5ce086ac7097.png) · [original source](https://motionsites.ai/?prompt=codenest-hero)
-- Summary: 暗色编程教育平台 hero，规格逐条编号写死，从背景布局到响应式断点不留发挥空间，适合学怎么把设计稿翻译成可执行规格。
-- Prompt excerpt:
-
-> Create a high-end, dark-themed hero section for a coding education platform called 'CodeNest' using React and Tailwind CSS. The design must be responsive and follow these precise specifications:
->
-> 1. Background & Layout:
->
-> Background: Implement a full-screen background video using the HLS stream: https://stream.mux.com/tLkHO1qZoaaQOUeVWo8hEBeGQfySP02EPS02BmnNFyXys.m3u8. Use hls.js and set enableWorker: false to ensure stability in sandboxed environments.
->
-> Overlays: Set the video to 60% opacity. Add a dark linear gradient from the left (#070b0a to transparent) and a bottom-up gradient for readability.
->
-> Grid System: Add three thin vertical grid lines (white/10 opacity) at the 25%, 50%, and 75% marks across the screen (visible on desktop).
->
-> Central Glow: Place a large horizontal SVG ellipse glow in the center-top area with a cyan/dark green hue, using a 25px Gaussian blur filter.
->
-> 2. The Liquid Glass Card:
->
-> Component: Create a 200x200px floating card positioned above the main headline, shifted exactly 50px upwards using translate-y-[-50px].
->
-> CSS Styling (Liquid Glass):
->
-> background: rgba(255, 255, 255, 0.01) with background-blend-mode: luminosity.
->
-> backdrop-filter: blur(4px).
->
-> box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.1).
->
-> Border Effect: A ::before pseudo-element with inset: 0, padding: 1.4px, and a 180-degree white linear gradient. Use -webkit-mask-composite: xor and mask-composite: exclude to create a sharp, high-end border frame.
->
-> Content: '[ 2025 ]' tag (14px), 'Taught by Industry Professionals' headline (18px, using Instrument Serif italic for 'Industry'), and a smal…
-
 ## Evidence index
 
 | Case | Creator | GoodCase evidence | Finished media | Original source | Card |
@@ -226,9 +209,11 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | 极简 AI 顾问个人作品集 | @shushant_l | [GoodCase](https://goodcase.ai/cases/ai-0f055800c6f5) | [Media](https://media.goodcase.ai/media/video/ai-0f055800c6f5.mp4) | [Original](https://x.com/shushant_l/status/2065041466951712940) | E3 |
 | AI 婚纱购物与虚拟试穿网站 | @AbhinavGirdhar | [GoodCase](https://goodcase.ai/cases/ai-8a5b6f3e36eb) | [Media](https://media.goodcase.ai/media/image/ai-8a5b6f3e36eb.jpg) | [Original](https://x.com/AbhinavGirdhar/status/1796544545594773725) | E4 |
 | AI 摄影工作室预约网站 | @thetripathi58 | [GoodCase](https://goodcase.ai/cases/ai-fef75f8c9cc8) | [Media](https://media.goodcase.ai/media/video/ai-fef75f8c9cc8.mp4) | [Original](https://x.com/thetripathi58/status/1934585075242344853) | E5 |
-| 极简个人作品集与数字商店 | @shushant_l | [GoodCase](https://goodcase.ai/cases/case-9d30de23150b) | [Media](https://media.goodcase.ai/media/video/case-9d30de23150b.mp4) | [Original](https://x.com/shushant_l/status/2066868516104601790) | E6 |
-| 浓缩咖啡订阅服务落地页 | @nikhilbhima | [GoodCase](https://goodcase.ai/cases/case-9fdee4d2d483) | [Media](https://media.goodcase.ai/media/video/case-9fdee4d2d483.mp4) | [Original](https://x.com/nikhilbhima/status/2045381925553201173) | E7 |
-| CodeNest Coding Platform | MotionSites | [GoodCase](https://goodcase.ai/cases/codenest-coding-platform) | [Media](https://media.goodcase.ai/cases/37c2f00731fc.gif) | [Original](https://motionsites.ai/?prompt=codenest-hero) | E8 |
+| Candle Shop | MotionSites | [GoodCase](https://goodcase.ai/cases/candle-shop) | [Media](https://media.goodcase.ai/cases/c177bb6d3b18.mp4) | [Original](https://motionsites.ai/?prompt=candle-shop) | E6 |
+| 极简个人作品集与数字商店 | @shushant_l | [GoodCase](https://goodcase.ai/cases/case-9d30de23150b) | [Media](https://media.goodcase.ai/media/video/case-9d30de23150b.mp4) | [Original](https://x.com/shushant_l/status/2066868516104601790) | E7 |
+| 浓缩咖啡订阅服务落地页 | @nikhilbhima | [GoodCase](https://goodcase.ai/cases/case-9fdee4d2d483) | [Media](https://media.goodcase.ai/media/video/case-9fdee4d2d483.mp4) | [Original](https://x.com/nikhilbhima/status/2045381925553201173) | E8 |
+| Ceramics Shop | MotionSites | [GoodCase](https://goodcase.ai/cases/ceramics-shop) | [Media](https://media.goodcase.ai/cases/8f943e2213b7.mp4) | [Original](https://motionsites.ai/?prompt=ceramics-shop) | E— |
+| CodeNest Coding Platform | MotionSites | [GoodCase](https://goodcase.ai/cases/codenest-coding-platform) | [Media](https://media.goodcase.ai/cases/37c2f00731fc.gif) | [Original](https://motionsites.ai/?prompt=codenest-hero) | E— |
 | Digitwist AI Builder | MotionSites | [GoodCase](https://goodcase.ai/cases/digitwist-ai-builder) | [Media](https://media.goodcase.ai/cases/7ab2104629a9.gif) | [Original](https://motionsites.ai/?prompt=digitwist-hero) | E— |
 | Galaxyscale 数据库产品多页 Demo | @albysjourney | [GoodCase](https://goodcase.ai/cases/galaxyscale-demo-3f7f2a5a7888) | [Media](https://media.goodcase.ai/media/video/galaxyscale-demo-3f7f2a5a7888.mp4) | [Original](https://x.com/albysjourney/status/2022997925048250658) | E— |
 | Grok 4.3 奶油色电商网站 | @aigoldrushh | [GoodCase](https://goodcase.ai/cases/grok-4-3-f8129253eeb6) | [Media](https://media.goodcase.ai/media/video/grok-4-3-f8129253eeb6.mp4) | [Original](https://x.com/aigoldrushh/status/2046598954943697068) | E— |
@@ -239,8 +224,6 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | Lovable 邮件签名生成器 | @felixhhaas | [GoodCase](https://goodcase.ai/cases/lovable-1ab5b549beb5) | [Media](https://media.goodcase.ai/media/video/lovable-1ab5b549beb5.mp4) | [Original](https://x.com/felixhhaas/status/2012151254408175841) | E— |
 | MiniMax Gateflow CLI 产品站 | @Av1dlive | [GoodCase](https://goodcase.ai/cases/minimax-gateflow-cli-686018a56185) | [Media](https://media.goodcase.ai/media/video/minimax-gateflow-cli-686018a56185.mp4) | [Original](https://x.com/Av1dlive/status/2018363609806696512) | E— |
 | MiniMax ZARA Cafe 电商网站 | @HeyZaraKhan | [GoodCase](https://goodcase.ai/cases/minimax-zara-cafe-7dbae384ee09) | [Media](https://media.goodcase.ai/media/video/minimax-zara-cafe-7dbae384ee09.mp4) | [Original](https://x.com/HeyZaraKhan/status/2062588457780965724) | E— |
-| Nano Banana 手绘线框转 SaaS 落地页 | @WoCStreet | [GoodCase](https://goodcase.ai/cases/nano-banana-saas-2a600998d9b0) | [Media](https://media.goodcase.ai/media/image/nano-banana-saas-2a600998d9b0.jpg) | [Original](https://x.com/WoCStreet/status/2008084668097446153) | E— |
-| Neo Brutalism 个人作品集 | @shushant_l | [GoodCase](https://goodcase.ai/cases/neo-brutalism-57ba09899348) | [Media](https://media.goodcase.ai/media/video/neo-brutalism-57ba09899348.mp4) | [Original](https://x.com/shushant_l/status/2064679099571089727) | E— |
 
 ## Derivation boundary
 
