@@ -1,6 +1,6 @@
 # Case evidence
 
-This workflow is derived from 9 published Cases across 9 creators.
+This workflow is derived from 10 published Cases across 9 creators.
 
 ## Operating rule
 
@@ -61,7 +61,39 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 > 2.2–5.5 seconds: The header, KAZE nameplate, role badge, level panel, and overall panel resolve through clean line-draw animations. Kaze emerges fully from shadow, takes a controlled breath, subtly shifts her shoulders and raised arm into the referenced pose, then fixes an intense gaze toward the viewer. Her hair, ribbons, and loose clothing react naturally to a growing current of wind. The football begins a slow, stable rotation beside her hand.
 > 5.5–10.8 seconds: The large overall score counts rapidly upward and lands precisely on 92. The level settles on 46. Each attribute bar fills smoothly from left to right in sequence—Speed 93, Power 91, Control 88, Stamina 90, Agility 94, Technique 89—each landing with a restrained mint pulse. The radar chart draws outward from its center and locks into the exact final polygon. Skill cards activate from top to bott…
 
-### E5 · MiniMax H3 Reaper游戏装备切换UI演示
+### E5 · 蚊子生存游戏：黄裙模特身上的任务关卡
+
+- Creator: @Just_sharon7
+- Evidence: [GoodCase](https://goodcase.ai/cases/just-sharon7-seedance-2-5-ai-5507b1430fcf) · [finished media](https://media.goodcase.ai/cases/4622d8b1f59a.mp4) · [poster](https://media.goodcase.ai/cases/cc900b7a152e.jpg) · [original source](https://x.com/Just_sharon7/status/2128309430689382602)
+- Summary: Mosquitos can't leave you alone anywhere! Seedance 2.5 on @FishCreativeHQ Prompt THE MOSQUITO HEIST — MISSION IMPOSSIBLE Style: Ultra-photorealistic live-action…
+- Prompt excerpt:
+
+> Mosquitos can't leave you alone anywhere!
+>
+> Seedance 2.5 on @FishCreativeHQ
+>
+> Prompt
+>
+> THE MOSQUITO HEIST — MISSION IMPOSSIBLE
+>
+> Style: Ultra-photorealistic live-action footage, authentic early-2000s MiniDV consumer camcorder aesthetic, immersive insect survival game, dynamic mosquito-following perspective, humorous storytelling, realistic environmental physics, and interactive gaming HUD overlays.
+> MAIN CHARACTER — FEMALE LEAD
+> An extremely beautiful 24-year-old young fashion model <<<image_1>>>. Preserve her exact facial identity, facial proportions, eye color, body proportions, hairstyle, and natural skin texture throughout the entire video.
+> Dress: A luxurious pastel butter-yellow corset-style gown featuring a fitted square-neckline bodice, intricate 3D white daisy appliqués, miniature pearls, shimmering sequins, golden embroidery, and delicate floral vines. Long, translucent tulle balloon sleeves and a flowing, layered tulle skirt with an elegant open-front design reveal her left leg and bare feet.
+>
+> Hairstyle: Long, voluminous, wavy blonde hair styled in an elegant half-up hairstyle, decorated with miniature white daisies and golden butterfly hairpins.
+>
+> Makeup: Luminous natural skin, champagne-gold eyeshadow, peach blush, long eyelashes, and glossy rose-pink lipstick.
+>
+> Accessories: Golden butterfly earrings, a delicate pearl necklace, a floral bracelet, and a delicate golden anklet around her left ankle.
+>
+> FEMALE LEAD — SITTING POSITION
+>
+> The young woman <<<image_1>>> is sitting comfortably on an ivory velvet chaise lounge in a naturally relaxed position.
+>
+> Her left leg is natu…
+
+### E6 · MiniMax H3 Reaper游戏装备切换UI演示
 
 - Creator: @ShamsAmin56
 - Evidence: [GoodCase](https://goodcase.ai/cases/minimax-h3-reaper-ui-b513e22a8c2e) · [finished media](https://media.goodcase.ai/media/video/minimax-h3-reaper-ui-b513e22a8c2e.mp4) · [poster](https://media.goodcase.ai/media/poster/minimax-h3-reaper-ui-b513e22a8c2e.jpg) · [original source](https://x.com/ShamsAmin56/status/2082798559901143224)
@@ -105,7 +137,7 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 > Component grid:
 > Shoulde…
 
-### E6 · 纸尿裤玩家见GTA下载还需十四小时崩溃
+### E7 · 纸尿裤玩家见GTA下载还需十四小时崩溃
 
 - Creator: @Zyvex_0x
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-cinematic-quality-mandatory-applies-to-every-shot-of-this-video-d1dab8446932) · [finished media](https://media.goodcase.ai/cases/c101a386ba06.mp4) · [poster](https://media.goodcase.ai/cases/98326ee65a29.jpg) · [original source](https://x.com/Zyvex_0x/status/2123082883556335933)
@@ -119,7 +151,7 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 > CINEMATIC QUALITY (mandatory, applies to every shot of this video):
 > Generate this video as real live-action footage from a top-budget feature film. It must be indistinguishable from a real camera shoot and never look AI-generated, CGI-plastic or animated. Shot on ARRI Alexa 65 with sharp high-end prime lenses, cinematography in the style of Greig Fraser: motivated natural light, soft realistic shadows, true-to-life exposure, deep but detailed blacks, no blown highlights. 24 fps with natural 180-degree shutter motion blur on all movement. Native high resolution with razor-sharp focus on the subject, crisp micro-contrast and high-frequency detail on every edge, skin pore and surface texture. Subtle organic film-like grain over the whole image, stable across frames. Natural, slightly muted real-world color grade with accurate skin tones. Keep this quality consistent from the first frame to the last, with no flicker, morphing, warping or te…
 
-### E7 · Seedance 2.5 蜘蛛反英雄游戏角色选择UI动画
+### E8 · Seedance 2.5 蜘蛛反英雄游戏角色选择UI动画
 
 - Creator: @pratishhhhh
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-ui-228cf63ce8ff) · [finished media](https://media.goodcase.ai/media/video/seedance-2-5-ui-228cf63ce8ff.mp4) · [poster](https://media.goodcase.ai/media/poster/seedance-2-5-ui-228cf63ce8ff.jpg) · [original source](https://x.com/pratishhhhh/status/2085679073632882880)
@@ -135,44 +167,6 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 > ui_screen:
 > base: "Game character-select interface matching @image1. Cool near-white background, fai…
 
-### E8 · 女外科医生的医院急救任务
-
-- Creator: @saniaspeaks_
-- Evidence: [GoodCase](https://goodcase.ai/cases/seedance-okay-this-feels-straight-out-of-gta-4dcfe15565a6) · [finished media](https://media.goodcase.ai/cases/c8ed67b6ad8e.mp4) · [poster](https://media.goodcase.ai/cases/9377bc7b94f2.jpg) · [original source](https://x.com/saniaspeaks_/status/2100429151719075851)
-- Summary: Okay this feels straight out of GTA Seedance 2.5 on @itsPolloAI Prompt Create a 30-second ultra-realistic AAA third-person medical action game mission set insid…
-- Prompt excerpt:
-
-> Okay this feels straight out of GTA
->
-> Seedance 2.5 on @itsPolloAI
->
-> Prompt
->
-> Create a 30-second ultra-realistic AAA third-person medical action game mission set inside a modern Japanese hospital, with the feel of premium GTA-style gameplay.
-> NAGI: Use the exact same NAGI identity and face from @ Image1 throughout. Young Japanese female surgeon with long straight black hair, blunt bangs, blue surgical scrubs, cap, mask, gloves, and hospital shoes. Perfect character consistency.
->
-> GAMEPLAY: One continuous playable third-person over-the-shoulder take from 0–27 seconds. Natural running, turning, grabbing equipment, opening doors, interacting with machines, and performing procedures. No montage or random cuts. One hard cut only at 27 seconds.
->
-> HUD throughout:
-> TOP LEFT: NAGI / DOCTOR LV. 12
-> TOP CENTER: MISSION: SAVE THE PATIENT
-> BOTTOM RIGHT: HEALTH: 100% / TIME: 03:42
->
-> 0–4s — CHECK VITALS
-> NAGI rushes into the emergency room, checks the unconscious patient's unstable monitor, and connects the monitoring equipment.
-> HUD: OBJECTIVE 1/5 — CHECK PATIENT VITALS → OBJECTIVE COMPLETE
->
-> 4–8s — STABILIZE
-> She connects an IV and adjusts the patient's oxygen support. The monitor becomes slightly more stable.
-> HUD: OBJECTIVE 2/5 — STABILIZE PATIENT → OBJECTIVE COMPLETE
->
-> 8–12s — COLLECT TOOLS
-> NAGI runs to the preparation area, opens a medical cabinet, grabs a sterile surgical tray, receives another instrument from a nurse, and rushes back.
-> HUD: OBJECTIVE 3/5 — COLLECT SURGICAL TOOLS → OBJECTIVE COMPLETE
->
-> 12–17s — SURGERY
-> She enters the operating room, positions herself beside the patient, surgical li…
-
 ## Evidence index
 
 | Case | Creator | GoodCase evidence | Finished media | Original source | Card |
@@ -181,10 +175,11 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | 游戏实机展示《Magnet Riot》主菜单到冲刺 | 卡尔 | [GoodCase](https://goodcase.ai/cases/doc3-game-realtime-magnetriot) | [Media](https://media.goodcase.ai/supabase-legacy/case-media/carl/doc3-game-realtime-magnetriot.mp4) | [Original](https://x.com/aiwarts?gc=doc3-game-realtime-magnetriot) | E2 |
 | 现代战争 FPS 实机画面 | @Just_sharon7 | [GoodCase](https://goodcase.ai/cases/fps-287977d45ea5) | [Media](https://media.goodcase.ai/cases/411b189c5435.webm) | [Original](https://x.com/Just_sharon7/status/2083064417798025721) | E3 |
 | GPT Image 2 + MiniMax H3 球员数据面板开场动画 | @aimikoda | [GoodCase](https://goodcase.ai/cases/gpt-image-2-minimax-h3-f6dfbd41c76d) | [Media](https://media.goodcase.ai/cases/3baed4a81407.mp4) | [Original](https://x.com/aimikoda/status/2086122377633575169) | E4 |
-| MiniMax H3 Reaper游戏装备切换UI演示 | @ShamsAmin56 | [GoodCase](https://goodcase.ai/cases/minimax-h3-reaper-ui-b513e22a8c2e) | [Media](https://media.goodcase.ai/media/video/minimax-h3-reaper-ui-b513e22a8c2e.mp4) | [Original](https://x.com/ShamsAmin56/status/2082798559901143224) | E5 |
-| 纸尿裤玩家见GTA下载还需十四小时崩溃 | @Zyvex_0x | [GoodCase](https://goodcase.ai/cases/seedance-2-5-cinematic-quality-mandatory-applies-to-every-shot-of-this-video-d1dab8446932) | [Media](https://media.goodcase.ai/cases/c101a386ba06.mp4) | [Original](https://x.com/Zyvex_0x/status/2123082883556335933) | E6 |
-| Seedance 2.5 蜘蛛反英雄游戏角色选择UI动画 | @pratishhhhh | [GoodCase](https://goodcase.ai/cases/seedance-2-5-ui-228cf63ce8ff) | [Media](https://media.goodcase.ai/media/video/seedance-2-5-ui-228cf63ce8ff.mp4) | [Original](https://x.com/pratishhhhh/status/2085679073632882880) | E7 |
-| 女外科医生的医院急救任务 | @saniaspeaks_ | [GoodCase](https://goodcase.ai/cases/seedance-okay-this-feels-straight-out-of-gta-4dcfe15565a6) | [Media](https://media.goodcase.ai/cases/c8ed67b6ad8e.mp4) | [Original](https://x.com/saniaspeaks_/status/2100429151719075851) | E8 |
+| 蚊子生存游戏：黄裙模特身上的任务关卡 | @Just_sharon7 | [GoodCase](https://goodcase.ai/cases/just-sharon7-seedance-2-5-ai-5507b1430fcf) | [Media](https://media.goodcase.ai/cases/4622d8b1f59a.mp4) | [Original](https://x.com/Just_sharon7/status/2128309430689382602) | E5 |
+| MiniMax H3 Reaper游戏装备切换UI演示 | @ShamsAmin56 | [GoodCase](https://goodcase.ai/cases/minimax-h3-reaper-ui-b513e22a8c2e) | [Media](https://media.goodcase.ai/media/video/minimax-h3-reaper-ui-b513e22a8c2e.mp4) | [Original](https://x.com/ShamsAmin56/status/2082798559901143224) | E6 |
+| 纸尿裤玩家见GTA下载还需十四小时崩溃 | @Zyvex_0x | [GoodCase](https://goodcase.ai/cases/seedance-2-5-cinematic-quality-mandatory-applies-to-every-shot-of-this-video-d1dab8446932) | [Media](https://media.goodcase.ai/cases/c101a386ba06.mp4) | [Original](https://x.com/Zyvex_0x/status/2123082883556335933) | E7 |
+| Seedance 2.5 蜘蛛反英雄游戏角色选择UI动画 | @pratishhhhh | [GoodCase](https://goodcase.ai/cases/seedance-2-5-ui-228cf63ce8ff) | [Media](https://media.goodcase.ai/media/video/seedance-2-5-ui-228cf63ce8ff.mp4) | [Original](https://x.com/pratishhhhh/status/2085679073632882880) | E8 |
+| 女外科医生的医院急救任务 | @saniaspeaks_ | [GoodCase](https://goodcase.ai/cases/seedance-okay-this-feels-straight-out-of-gta-4dcfe15565a6) | [Media](https://media.goodcase.ai/cases/c8ed67b6ad8e.mp4) | [Original](https://x.com/saniaspeaks_/status/2100429151719075851) | E— |
 | 女主播直播金库劫案逃亡 | @doctorwasif | [GoodCase](https://goodcase.ai/cases/seedance-use-image1-as-highest-priority-reference-for-haneul-87857bb7ac9c) | [Media](https://media.goodcase.ai/cases/aada466bc8d2.mp4) | [Original](https://x.com/doctorwasif/status/2101176910244139187) | E— |
 
 ## Derivation boundary

@@ -1,6 +1,6 @@
 # Case evidence
 
-This workflow is derived from 110 published Cases across 68 creators.
+This workflow is derived from 114 published Cases across 70 creators.
 
 ## Operating rule
 
@@ -135,24 +135,37 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 > SHOT 8
 > The woman hands everything back t…
 
-### E8 · 动画海盗动作序列
+### E8 · 黑暗中世纪骑士动画提示词
 
-- Creator: @itsshara_ai
-- Evidence: [GoodCase](https://goodcase.ai/cases/case-30f9477f562c) · [finished media](https://media.goodcase.ai/media/video/case-30f9477f562c.mp4) · [poster](https://media.goodcase.ai/media/poster/case-30f9477f562c.jpg) · [original source](https://x.com/itsshara_ai/status/2079565454436426187)
-- Summary: 一个风格化的 2D 动画提示词，用于表现暴风雨中大帆船上的高强度海盗战斗序列，包含多个角色视角和快节奏动作。
+- Creator: @itsSaira_1
+- Evidence: [GoodCase](https://goodcase.ai/cases/case-1f52d26f0cc2) · [finished media](https://media.goodcase.ai/cases/0cc28dc97505.mp4) · [poster](https://media.goodcase.ai/cases/ae899cb3e474.jpg) · [original source](https://x.com/itsSaira_1/status/2125830511646081486)
+- Summary: 一个结构化提示词，用于创作黑暗中世纪奇幻动画，描绘骑士拯救小女孩的场景，包含分镜拆解、视觉质量及音频指导。
 - Prompt excerpt:
 
-> Premium stylized 2D animated pirate action sequence, bold black ink-outline comic-animation style, flat cel-shaded coloring with dramatic high-contrast lighting, matching a high-end animated game-cinematic look. 15 seconds, fast-cut action-trailer pacing across 12 rapid scenes. Reference: THE CREW (@img1) — CAPTAIN, THE QUARTERMASTER, THE OLD NAVIGATOR — matching each character's exact face, outfit, and design throughout. Location: their own weathered galleon deck, at stormy dusk under bright overcast grey-white daylight (NOT pitch-black night — the storm clouds and rain are dramatic but the scene stays clearly lit throughout), in a torrential storm, under boarding attack from a rival pirate ship.
+> Create a breathtaking, dark medieval fantasy cinematic animation featuring a mysterious armored knight who discovers a frightened little girl trapped inside an ancient kingdom.
 >
-> (0:00–0:01.2) A rival pirate ship looms alongside through fog and rain, a cannon flash bursting bright against the pale overcast storm sky. Wide static low-angle shot.
+> SCENE 1 (0–3 SECONDS):
+> A mysterious black-armored knight stands on an ancient stone bridge in a fog-covered medieval kingdom. Close-up of his gloved hand gripping a medieval sword. Cinematic camera movement, cold atmosphere, dramatic lighting.
 >
-> (0:01.2–0:02.2) THE OLD NAVIGATOR wrenches the ship's wheel hard, rain streaming down his weathered face, the deck tilting as a cannonball splashes close off the bow. Close handheld shot with subtle shake.
+> SCENE 2 (3–6 SECONDS):
+> The knight slowly raises his sword and walks toward a massive ancient castle gate. His metal armor reflects the dim light as thick fog moves around him. Show powerful cinematic camera angles.
 >
-> (0:02.2–0:03.2) Grappling hooks fly through the rain-streaked air and bite into the deck railing with sharp metallic impacts. Fast tracking shot following a hook mid-flight.
+> SCENE 3 (6–9 SECONDS):
+> Inside the castle courtyard, an old hanging rope swings gently beside a massive wooden gate. The atmosphere is dark, mysterious, and emotional.
 >
-> (0:03.2–0:04.2) Rival boarders swing across on ropes between the ships, clearly lit against the bright grey storm sky with a lightning flash adding a brief highlight. Wide low-angle composition, figures fully visible rather than in silhouette.
+> SCENE 4 (9–12 SECONDS):
+> A terrified little girl with innocent eyes suddenly appears behind an old wooden door. She looks toward the approaching knight with fear and hope. Emotional close-up of her face.
 >
-> (0:04.2–0:05.4) THE QUARTERMASTER draws his knife in one fluid, practiced motion, his scarred fa…
+> SCENE 5 (12–15 SECONDS):
+> The mysterious knight stands protectively in front of the little girl, holding his sword while facing the ruined castle entrance. Final dramatic close-up of his mysterious helmet and eyes. End with a powerful cinematic moment.
+>
+> VISUAL QUALITY
+>
+> Ultra-detailed medieval armor, realistic metal textures, expressive facial animation, atmospheric fog, cinematic depth of field, dramatic lighting, beautiful environmental details, smooth character movements, professional camera transitions, consistent character appearance throughout the video.
+>
+> AUDIO DIRECTION
+>
+> Epic e…
 
 ## Evidence index
 
@@ -165,7 +178,8 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | 魔幻都市奇幻战斗动画 | @haruuraeadss | [GoodCase](https://goodcase.ai/cases/case-16429da4be7b) | [Media](https://media.goodcase.ai/media/video/case-16429da4be7b.mp4) | [Original](https://x.com/haruuraeadss/status/2080976327231107259) | E5 |
 | 赛博朋克赛博之刃战斗 | @luxaios | [GoodCase](https://goodcase.ai/cases/case-1a9a2c659866) | [Media](https://media.goodcase.ai/media/video/case-1a9a2c659866.mp4) | [Original](https://x.com/luxaios/status/2080628740955218120) | E6 |
 | 韩国社区动作喜剧场景 | @AIwithSynthia | [GoodCase](https://goodcase.ai/cases/case-1e4f684b45b0) | [Media](https://media.goodcase.ai/cases/955088198bf2.mp4) | [Original](https://x.com/AIwithSynthia/status/2097532372921229702) | E7 |
-| 动画海盗动作序列 | @itsshara_ai | [GoodCase](https://goodcase.ai/cases/case-30f9477f562c) | [Media](https://media.goodcase.ai/media/video/case-30f9477f562c.mp4) | [Original](https://x.com/itsshara_ai/status/2079565454436426187) | E8 |
+| 黑暗中世纪骑士动画提示词 | @itsSaira_1 | [GoodCase](https://goodcase.ai/cases/case-1f52d26f0cc2) | [Media](https://media.goodcase.ai/cases/0cc28dc97505.mp4) | [Original](https://x.com/itsSaira_1/status/2125830511646081486) | E8 |
+| 动画海盗动作序列 | @itsshara_ai | [GoodCase](https://goodcase.ai/cases/case-30f9477f562c) | [Media](https://media.goodcase.ai/media/video/case-30f9477f562c.mp4) | [Original](https://x.com/itsshara_ai/status/2079565454436426187) | E— |
 | 凤凰骑士变身序列 | @LudovicCreator | [GoodCase](https://goodcase.ai/cases/case-4306bf4e075c) | [Media](https://media.goodcase.ai/media/video/case-4306bf4e075c.mp4) | [Original](https://x.com/LudovicCreator/status/2081092171428401560) | E— |
 | 整体视频参考@视频 舞蹈动作，人物长相@图，衣服@图。 | w无霜 | [GoodCase](https://goodcase.ai/cases/case-761b6c9253e3) | [Media](https://media.goodcase.ai/supply-media/visual-xiaohongshu-20261014/6ac77dc1000000001500cff3/media-video.mp4) | [Original](https://www.xiaohongshu.com/explore/6ac77dc1000000001500cff3?xsec_token=YB4ZxSZHGStoh9WC_gmg0xiRDf3Ng4hno22sdhGIFi5T4=&gc=6ac77dc1000000001500cff3-2) | E— |
 | 屋顶追逐动作短语 | @LANDCASTER_92 | [GoodCase](https://goodcase.ai/cases/case-8f7479c32251) | [Media](https://media.goodcase.ai/media/video/case-8f7479c32251.mp4) | [Original](https://x.com/LANDCASTER_92/status/2081432738683314614) | E— |
@@ -177,7 +191,6 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | 传奇骑士堡垒之战 | @CharaspowerAI | [GoodCase](https://goodcase.ai/cases/case-c726edc4268d) | [Media](https://media.goodcase.ai/media/video/case-c726edc4268d.mp4) | [Original](https://x.com/CharaspowerAI/status/2080306973220725206) | E— |
 | 珠宝精品店武术动作大片 | @mimu_ai1 | [GoodCase](https://goodcase.ai/cases/case-d0f11d1ff17c) | [Media](https://media.goodcase.ai/cases/829eb48c60a3.mp4) | [Original](https://x.com/mimu_ai1/status/2091215411341930633) | E— |
 | 夜间追逐电影级镜头 | @bmx_ai13 | [GoodCase](https://goodcase.ai/cases/case-d30f8318a084) | [Media](https://media.goodcase.ai/media/video/case-d30f8318a084.mp4) | [Original](https://x.com/bmx_ai13/status/2081091640857702427) | E— |
-| 黑板火柴人空手道对决 | @mrdejie | [GoodCase](https://goodcase.ai/cases/case-de248f679b06) | [Media](https://media.goodcase.ai/media/video/case-de248f679b06.mp4) | [Original](https://x.com/mrdejie/status/2079463899305476233) | E— |
 
 ## Derivation boundary
 
