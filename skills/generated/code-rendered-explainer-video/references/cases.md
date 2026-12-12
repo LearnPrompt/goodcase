@@ -1,6 +1,6 @@
 # Case evidence
 
-This workflow is derived from 6 published Cases across 6 creators.
+This workflow is derived from 7 published Cases across 7 creators.
 
 ## Operating rule
 
@@ -89,7 +89,22 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 
 > Adopt the role of an expert motion designer. Build a 30-second animated explainer for my business as a single HTML page. 5 scenes. The customer's problem, what I do, how it works in 3 steps, one proof point, and my name at the end. Bold text, smooth transitions, my brand colours. My business {argument name="business_description" default="[DESCRIBE WHAT YOU SELL, WHO IT'S FOR AND YOUR COLOURS]"}
 
-### E5 · Room to Quarks 缩放动画
+### E5 · MiniMax：用threejs生成一个秦始皇坐喜羊羊儿童摇摇车，要有精致逼真的高精度建模
+
+- Creator: @UFO2002616
+- Evidence: [GoodCase](https://goodcase.ai/cases/minimax-threejs-fb6f8e949c82) · [finished media](https://media.goodcase.ai/cases/18e9fcfaebbf.mp4) · [poster](https://media.goodcase.ai/cases/b4febcaa246e.jpg) · [original source](https://x.com/UFO2002616/status/2128651427119796379)
+- Summary: Minimax M4 雷霆大思考整整 3 小时，直出的秦始皇骑喜羊羊摇摇车，一个提示词吃了我 80% 的周额度 我大受震撼，从来没见过哪个模型做出这样精致的丑东西，完全看不出一点蒸馏的影子。这人脸是真建模了的，而不是用个垃圾模型套贴图，这摇摇车相当奇怪，但是又非常对提示词的味 同时测试 6.2 Astra Max 和 …
+- Prompt excerpt:
+
+> 用threejs生成一个秦始皇坐喜羊羊儿童摇摇车，要有精致逼真的高精度建模
+> 秦始皇的服装要符合角色身份，尽可能的细节，考虑各种配饰和花纹，人物五官不要几何化
+> 喜羊羊儿童摇摇车要有劣质塑料质感，有一定做旧，摇摇车上有五颜六色的彩灯闪烁，配上儿童音乐
+> 整个儿童摇摇车的动态要用非线性动画，尽可能生动，秦始皇也跟着摇摇车的摇动前仰后合
+> 场景在一个中国宫殿里，原本是皇位的地方替换成喜羊羊摇摇车，宫殿的建模尽可能精致细节，符合秦朝的风格
+> 使用精致的渲染，可以加上路径追踪，高清材质，良好的环境光渲染和环境光闭塞
+> 整个风格有一种中式梦核的感觉
+
+### E6 · Room to Quarks 缩放动画
 
 - Creator: @VictorTaelin
 - Evidence: [GoodCase](https://goodcase.ai/cases/room-to-quarks-8828fb5f29d0) · [finished media](https://media.goodcase.ai/cases/2383d2856499.mp4) · [poster](https://media.goodcase.ai/cases/53fe48a44c94.jpg) · [original source](https://x.com/VictorTaelin/status/2103299766473875778)
@@ -98,7 +113,7 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 
 > Create an animated sequence that starts in a room, zooms into a MacBook, then into an Apple M4 chip, followed by atoms, and finally quarks. Use HTML and Three.js for rendering.
 
-### E6 · 什么是 Transformer Explainer
+### E7 · 什么是 Transformer Explainer
 
 - Creator: @dotey
 - Evidence: [GoodCase](https://goodcase.ai/cases/transformer-explainer-7d2aa7449fc4) · [finished media](https://media.goodcase.ai/cases/68536239806b.mp4) · [poster](https://media.goodcase.ai/cases/d4a552d042ce.jpg) · [original source](https://x.com/dotey/status/2103683057689522564)
@@ -120,8 +135,9 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | 波特兰公交服务地图动画 | @milos_gis | [GoodCase](https://goodcase.ai/cases/case-3003770cb528) | [Media](https://media.goodcase.ai/cases/8535ce0c6ac4.mp4) | [Original](https://x.com/milos_gis/status/2103751211040317580) | E2 |
 | 用 GSAP 和 Three.js 写代码做高端动效视频 | @everestchris6 | [GoodCase](https://goodcase.ai/cases/case-48175d8e8ac4) | [Media](https://media.goodcase.ai/cases/f0b654c82794.mp4) | [Original](https://x.com/everestchris6/status/2104965415164399895) | E3 |
 | 单页 HTML 做 30 秒商业动画解说 | @alex_prompter | [GoodCase](https://goodcase.ai/cases/case-df71349792f3) | [Media](https://media.goodcase.ai/cases/23fa6c689abf.mp4) | [Original](https://x.com/alex_prompter/status/2103499977632997524) | E4 |
-| Room to Quarks 缩放动画 | @VictorTaelin | [GoodCase](https://goodcase.ai/cases/room-to-quarks-8828fb5f29d0) | [Media](https://media.goodcase.ai/cases/2383d2856499.mp4) | [Original](https://x.com/VictorTaelin/status/2103299766473875778) | E5 |
-| 什么是 Transformer Explainer | @dotey | [GoodCase](https://goodcase.ai/cases/transformer-explainer-7d2aa7449fc4) | [Media](https://media.goodcase.ai/cases/68536239806b.mp4) | [Original](https://x.com/dotey/status/2103683057689522564) | E6 |
+| MiniMax：用threejs生成一个秦始皇坐喜羊羊儿童摇摇车，要有精致逼真的高精度建模 | @UFO2002616 | [GoodCase](https://goodcase.ai/cases/minimax-threejs-fb6f8e949c82) | [Media](https://media.goodcase.ai/cases/18e9fcfaebbf.mp4) | [Original](https://x.com/UFO2002616/status/2128651427119796379) | E5 |
+| Room to Quarks 缩放动画 | @VictorTaelin | [GoodCase](https://goodcase.ai/cases/room-to-quarks-8828fb5f29d0) | [Media](https://media.goodcase.ai/cases/2383d2856499.mp4) | [Original](https://x.com/VictorTaelin/status/2103299766473875778) | E6 |
+| 什么是 Transformer Explainer | @dotey | [GoodCase](https://goodcase.ai/cases/transformer-explainer-7d2aa7449fc4) | [Media](https://media.goodcase.ai/cases/68536239806b.mp4) | [Original](https://x.com/dotey/status/2103683057689522564) | E7 |
 
 ## Derivation boundary
 

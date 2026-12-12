@@ -1,6 +1,6 @@
 # Case evidence
 
-This workflow is derived from 86 published Cases across 39 creators.
+This workflow is derived from 93 published Cases across 44 creators.
 
 ## Operating rule
 
@@ -236,6 +236,7 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | 高级液态玻璃 Bento 网格产品信息图，含 8 个模块 | @MansiSanghani1 | [GoodCase](https://goodcase.ai/cases/bento-8-a1c6fd3c7c70) | [Media](https://media.goodcase.ai/cases/b52ced2fa193.png) | [Original](https://x.com/MansiSanghani1/status/2013550795224961492) | E8 |
 | 海盐焦糖拿铁海报 | @xiaoxiaodong01 | [GoodCase](https://goodcase.ai/cases/case-07163cd3ebdb) | [Media](https://media.goodcase.ai/media/image/case-07163cd3ebdb.jpg) | [Original](https://x.com/xiaoxiaodong01/status/2078098079992119579) | E— |
 | 复古蜡笔艺术海报 | @xiaoxiaodong01 | [GoodCase](https://goodcase.ai/cases/case-11a17d4d4b4c) | [Media](https://media.goodcase.ai/cases/9d378892b70a.jpg) | [Original](https://x.com/xiaoxiaodong01/status/2096262813010600335) | E— |
+| 冲绳旅行记忆拼贴 | @genel_ai | [GoodCase](https://goodcase.ai/cases/case-17c15559a8f2) | [Media](https://media.goodcase.ai/cases/e8375b339d64.jpg) | [Original](https://x.com/genel_ai/status/2046852688491807008) | E— |
 | 当代平面设计展览海报 | @ChillaiKalan__ | [GoodCase](https://goodcase.ai/cases/case-33a820efca19) | [Media](https://media.goodcase.ai/cases/1a97078e86d9.jpg) | [Original](https://x.com/ChillaiKalan__/status/2092277085914206655) | E— |
 | 创意涂鸦海报生成器 | @xiaoxiaodong01 | [GoodCase](https://goodcase.ai/cases/case-38332d7c1f27) | [Media](https://media.goodcase.ai/media/image/case-38332d7c1f27.jpg) | [Original](https://x.com/xiaoxiaodong01/status/2090834371423183135) | E— |
 | 六名嫌疑人推理谜题证据板 | @MiniMax_AI | [GoodCase](https://goodcase.ai/cases/case-42a4e14f1ad1) | [Media](https://media.goodcase.ai/cases/a763f9198c86.jpg) | [Original](https://x.com/MiniMax_AI/status/2120538313383669950) | E— |
@@ -245,7 +246,6 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | 贴纸拼贴 / 创意图像合成/钱包/护照夹 | 野猪A6 | [GoodCase](https://goodcase.ai/cases/case-6d72adabab02) | [Media](https://media.goodcase.ai/media/image/case-6d72adabab02.webp) | [Original](https://www.liblib.art/modelinfo/a104e1357d354686a53df93d0b6aabc9) | E— |
 | 玻璃杯里的微缩手绘小人插画 | @MrLarus | [GoodCase](https://goodcase.ai/cases/case-7730f07ddd34) | [Media](https://media.goodcase.ai/cases/c7544278e913.jpg) | [Original](https://x.com/MrLarus/status/2120455717517984166) | E— |
 | 几何治愈系艺术海报 | @xiaoxiaodong01 | [GoodCase](https://goodcase.ai/cases/case-7b69b37ecac0) | [Media](https://media.goodcase.ai/media/image/case-7b69b37ecac0.jpg) | [Original](https://x.com/xiaoxiaodong01/status/2094414873837146267) | E— |
-| 复古编辑摄影海报提示词 | @Taaruk_ | [GoodCase](https://goodcase.ai/cases/case-82d0bda32b66) | [Media](https://media.goodcase.ai/cases/c1150d301fa7.jpg) | [Original](https://x.com/Taaruk_/status/2124358326486269975) | E— |
 
 ## Derivation boundary
 

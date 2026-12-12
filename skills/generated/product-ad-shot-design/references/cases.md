@@ -1,6 +1,6 @@
 # Case evidence
 
-This workflow is derived from 71 published Cases across 46 creators.
+This workflow is derived from 74 published Cases across 49 creators.
 
 ## Operating rule
 
@@ -111,27 +111,19 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 
 > Create a high-end cinematic burger commercial in portrait format, designed like a premium restaurant campaign.  Open on an extreme macro shot of a golden toasted bun, revealing tiny bake-specks, soft flour dusting and rich surface texture under warm directional light. The camera glides smoothly across the bun, then pulls back as the burger ingredients separate into a perfectly aligned exploded stack above a matte wooden tabletop.  The full burger floats on a single vertical axis: toasted top bun, crisp ruffled lettuce, glossy tomato slices, translucent purple-red onion rings, melted cheddar, a thick char-grilled beef patty and toasted bottom bun. Each layer moves with elegant controlled motion, subtle rotation and realistic weight.  Use premium food-commercial camera movement throughout: macro tracking shots, smooth dolly pushes, slow orbital moves, shallow-focus passes between ingredients and precise rack focuses. Add occasional speed ramps into slow-motion beauty moments. Let tiny crumbs, droplets and subtle steam move through the light for additional depth.  Integrate bold hand-lettered white typography directly into the composition. Words appear between the floating burger layers, following the camera movement with kinetic typography. Letters can slide behind ingredients, reveal through depth, stretch slightly during transitions and lock cleanly into place. Add minimal white doodle strokes and graphic accent lines that animate around key ingredients.  Lighting is luxurious and appetizing: soft directional key from upper-left, controlled fill, warm highlights, deep dimen…
 
-### E8 · Seedance 参考图角色的墨镜耳机 UGC 短片
+### E8 · 柠檬饮料广告从发愁构思到成片
 
-- Creator: @AIwithkhan
-- Evidence: [GoodCase](https://goodcase.ai/cases/aiwithkhan-seedance-ai-2ee8c62c7d26) · [finished media](https://media.goodcase.ai/media/video/aiwithkhan-seedance-ai-2ee8c62c7d26.mp4) · [poster](https://media.goodcase.ai/media/poster/aiwithkhan-seedance-ai-2ee8c62c7d26.jpg) · [original source](https://x.com/AIwithkhan/status/2089686478100341051)
-- Summary: Sunglasses and Earbuds - UGC Seedance 2.5 on @itsPolloAI has me genuinely impressed. The animation feels more fluid, the
+- Creator: @aiwithaly
+- Evidence: [GoodCase](https://goodcase.ai/cases/aiwithaly-ai-24ac923ba765) · [finished media](https://media.goodcase.ai/cases/9e96fcf332b1.mp4) · [poster](https://media.goodcase.ai/cases/5742eb796ed1.jpg) · [original source](https://x.com/aiwithaly/status/2127586914618450231)
+- Summary: The CapCut plugin is now officially available in ChatGPT! A new campaign usually means a creative brief, a pile of footage, and a deadline that feels way too cl…
 - Prompt excerpt:
 
-> Use the uploaded reference image as the exact character reference. Preserve her facial identity, hairstyle, eye color, makeup, skin tone, body proportions, jewelry, and overall appearance consistently throughout the video. Change her top to a fitted sleeveless top in Orange  and keep it consistent. Use the uploaded sunglasses, earbuds, retail packaging, and carrying cases as locked product references. Preserve exact product shapes, colors, materials, proportions, buttons, lenses, hinges, charging case, and details throughout.Create an ultra-
+> The CapCut plugin is now officially available in ChatGPT!
+> A new campaign usually means a creative brief, a pile of footage, and a deadline that feels way too close. Here's a workflow worth trying: upload the campaign footage, tell ChatGPT the ad concept, let CapCut help assemble the scenes, then review and optimize the product shots and transitions.
+> US users can search for CapCut in the plugin directory, while users outside the US can still get started through a prompt.
+> Have a campaign coming up? Get your editing workflow moving and create your next product ad with the CapCut plugin today! Outside the US? Copy the installation prompt here: https://t.co/vq5mpKXr51
 >
-> realistic UGC luxury lifestyle review filmed inside a modern luxury bedroom during warm golden hour. Use natural window light, soft shadows, realistic skin texture, subtle handheld smartphone movement, shallow depth of field, and premium commercial-quality cinematography.0–5 seconds:The woma
->
-> n sits on the ed
-> ge of the bed with the orange product packaging beside her. She looks into the camera, smiles, and says:“Okay, these two have se
-> riously upgraded my everyday routine.”5–11 seconds:She picks up the sunglasses, ope
-> ns the orange packaging, and slowly reveals them. She rotates the sunglasses toward the camera while saying:“The sunglasses immediately caug
-> ht my attention—the finish, the shape, everything feels so premium.”11–18 seconds:She puts on the sungla sses and looks tow
-> ard the window, then turns back toward the camera. She says:“They’re lightweight, comfortable, and h
-> onestly look even better in natural light.”18–24 seconds:She picks up the earbuds and o
->
-> pens their chargin
-> g case. Show a detailed macro shot of the earbuds and…
+> #CapCutDidThat #ChatGPT #CapCutGPTPlugin
 
 ## Evidence index
 
@@ -144,7 +136,8 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | 复古汽水广告 Crimson Cola | @DjajaYerry75 | [GoodCase](https://goodcase.ai/cases/crimson-cola-99e9ec88e937) | [Media](https://media.goodcase.ai/media/video/crimson-cola-99e9ec88e937.mp4) | [Original](https://x.com/DjajaYerry75/status/2080666062690140315) | E5 |
 | 皮克斯风格 3D 咖啡广告 | @iam_damayor | [GoodCase](https://goodcase.ai/cases/3d-5cb0f8fdaefb) | [Media](https://media.goodcase.ai/media/video/3d-5cb0f8fdaefb.mp4) | [Original](https://x.com/iam_damayor/status/2081448072706723933) | E6 |
 | 悬浮分层汉堡组装广告 | @aimikoda | [GoodCase](https://goodcase.ai/cases/aimikoda-minimax-h3-ai-c30a47a239f6) | [Media](https://media.goodcase.ai/media/video/aimikoda-minimax-h3-ai-c30a47a239f6.mp4) | [Original](https://x.com/aimikoda/status/2094279178602283013) | E7 |
-| Seedance 参考图角色的墨镜耳机 UGC 短片 | @AIwithkhan | [GoodCase](https://goodcase.ai/cases/aiwithkhan-seedance-ai-2ee8c62c7d26) | [Media](https://media.goodcase.ai/media/video/aiwithkhan-seedance-ai-2ee8c62c7d26.mp4) | [Original](https://x.com/AIwithkhan/status/2089686478100341051) | E8 |
+| 柠檬饮料广告从发愁构思到成片 | @aiwithaly | [GoodCase](https://goodcase.ai/cases/aiwithaly-ai-24ac923ba765) | [Media](https://media.goodcase.ai/cases/9e96fcf332b1.mp4) | [Original](https://x.com/aiwithaly/status/2127586914618450231) | E8 |
+| Seedance 参考图角色的墨镜耳机 UGC 短片 | @AIwithkhan | [GoodCase](https://goodcase.ai/cases/aiwithkhan-seedance-ai-2ee8c62c7d26) | [Media](https://media.goodcase.ai/media/video/aiwithkhan-seedance-ai-2ee8c62c7d26.mp4) | [Original](https://x.com/AIwithkhan/status/2089686478100341051) | E— |
 | MiniMax H3 参考图驱动的产品时尚短片 | @CaliraVal | [GoodCase](https://goodcase.ai/cases/caliraval-minimax-h3-ai-ccf8d06fad6f) | [Media](https://media.goodcase.ai/media/video/caliraval-minimax-h3-ai-ccf8d06fad6f.mp4) | [Original](https://x.com/CaliraVal/status/2089221706435248245) | E— |
 | 大理石楼梯唇彩广告 | @AIwithSynthia | [GoodCase](https://goodcase.ai/cases/case-05cc8692de27) | [Media](https://media.goodcase.ai/cases/b637e0c6f931.webm) | [Original](https://x.com/AIwithSynthia/status/2082845923152150697) | E— |
 | 智能手表产品生活方式广告 | @AIwithkhan | [GoodCase](https://goodcase.ai/cases/case-146e12082f4d) | [Media](https://media.goodcase.ai/media/video/case-146e12082f4d.mp4) | [Original](https://x.com/AIwithkhan/status/2080519081959276735) | E— |
@@ -156,7 +149,6 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | 触感剪纸风格产品展示 | @thesocialalpha_ | [GoodCase](https://goodcase.ai/cases/case-7aea1313f63b) | [Media](https://media.goodcase.ai/media/video/case-7aea1313f63b.mp4) | [Original](https://x.com/thesocialalpha_/status/2073075642996777159) | E— |
 | 可口可乐时尚转场广告 | @johnAGI168 | [GoodCase](https://goodcase.ai/cases/case-887d0484c2ce) | [Media](https://media.goodcase.ai/media/video/case-887d0484c2ce.mp4) | [Original](https://x.com/johnAGI168/status/2079810430252331482) | E— |
 | 超高端香水电影级广告 | @SadiaMalik182 | [GoodCase](https://goodcase.ai/cases/case-91461617e987) | [Media](https://media.goodcase.ai/cases/2722820a0df4.webm) | [Original](https://x.com/SadiaMalik182/status/2082776032042783085) | E— |
-| 写实风格无线耳机广告 | @hiapi_ai | [GoodCase](https://goodcase.ai/cases/case-96017ad7706f) | [Media](https://media.goodcase.ai/media/video/case-96017ad7706f.mp4) | [Original](https://x.com/hiapi_ai/status/2081294040415482322) | E— |
 
 ## Derivation boundary
 

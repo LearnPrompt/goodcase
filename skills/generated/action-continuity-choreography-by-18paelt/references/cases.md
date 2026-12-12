@@ -1,12 +1,80 @@
 # Case evidence
 
-This is an unofficial synthesis of a recurring method found in 5 published Cases attributed to itsSaira_1. It is not an official Skill from that creator.
+This is an unofficial synthesis of a recurring method found in 7 published Cases attributed to itsSaira_1. It is not an official Skill from that creator.
 
 ## Operating rule
 
 Choose one evidence card below as the anchor before drafting. Inspect its finished media, then state which traits will be preserved, replaced, and avoided. A title match alone is not evidence.
 
-### E1 · 金甲骑士在废墟教堂中抵御恶魔
+### E1 · 黑暗中世纪骑士动画提示词
+
+- Creator: @itsSaira_1
+- Evidence: [GoodCase](https://goodcase.ai/cases/case-1f52d26f0cc2) · [finished media](https://media.goodcase.ai/cases/0cc28dc97505.mp4) · [poster](https://media.goodcase.ai/cases/ae899cb3e474.jpg) · [original source](https://x.com/itsSaira_1/status/2125830511646081486)
+- Summary: 一个结构化提示词，用于创作黑暗中世纪奇幻动画，描绘骑士拯救小女孩的场景，包含分镜拆解、视觉质量及音频指导。
+- Prompt excerpt:
+
+> Create a breathtaking, dark medieval fantasy cinematic animation featuring a mysterious armored knight who discovers a frightened little girl trapped inside an ancient kingdom.
+>
+> SCENE 1 (0–3 SECONDS):
+> A mysterious black-armored knight stands on an ancient stone bridge in a fog-covered medieval kingdom. Close-up of his gloved hand gripping a medieval sword. Cinematic camera movement, cold atmosphere, dramatic lighting.
+>
+> SCENE 2 (3–6 SECONDS):
+> The knight slowly raises his sword and walks toward a massive ancient castle gate. His metal armor reflects the dim light as thick fog moves around him. Show powerful cinematic camera angles.
+>
+> SCENE 3 (6–9 SECONDS):
+> Inside the castle courtyard, an old hanging rope swings gently beside a massive wooden gate. The atmosphere is dark, mysterious, and emotional.
+>
+> SCENE 4 (9–12 SECONDS):
+> A terrified little girl with innocent eyes suddenly appears behind an old wooden door. She looks toward the approaching knight with fear and hope. Emotional close-up of her face.
+>
+> SCENE 5 (12–15 SECONDS):
+> The mysterious knight stands protectively in front of the little girl, holding his sword while facing the ruined castle entrance. Final dramatic close-up of his mysterious helmet and eyes. End with a powerful cinematic moment.
+>
+> VISUAL QUALITY
+>
+> Ultra-detailed medieval armor, realistic metal textures, expressive facial animation, atmospheric fog, cinematic depth of field, dramatic lighting, beautiful environmental details, smooth character movements, professional camera transitions, consistent character appearance throughout the video.
+>
+> AUDIO DIRECTION
+>
+> Epic e…
+
+### E2 · 废墟摩天楼中绿甲与黑甲对决
+
+- Creator: @itsSaira_1
+- Evidence: [GoodCase](https://goodcase.ai/cases/itssaira-1-seedance-2-5-ai-8facd8296d5f) · [finished media](https://media.goodcase.ai/cases/7ada8e144d49.mp4) · [poster](https://media.goodcase.ai/cases/718e8a9ca656.jpg) · [original source](https://x.com/itsSaira_1/status/2126543654114267208)
+- Summary: TITLE: THE ULTIMATE GREEN VS BLACK WARRIOR BATTLE ⚔️ Made with Seedance 2.5 PROMPT Create an intense, ultra-realistic cinematic superhero battle between two pow…
+- Prompt excerpt:
+
+> TITLE: THE ULTIMATE GREEN VS BLACK WARRIOR BATTLE ⚔️
+>
+> Made with Seedance 2.5
+>
+> PROMPT
+>
+> Create an intense, ultra-realistic cinematic superhero battle between two powerful armored warriors inside a destroyed modern skyscraper.
+>
+> CHARACTER 1 – GREEN WARRIOR:
+> A powerful superhero wearing a metallic emerald-green armored suit, golden chest armor, white gloves, and a sleek green helmet with a dark visor.
+>
+> CHARACTER 2 – BLACK WARRIOR:
+> A mysterious fighter wearing a glossy black armored suit with golden shoulder armor, golden chest details, and a black helmet with a reflective visor.
+>
+> SCENE 1 (0–3 SECONDS):
+> The Green Warrior walks forward through a destroyed skyscraper lobby. Dust floats through the air as the Black Warrior suddenly appears in front of him. Cinematic camera slowly pushes toward both fighters.
+>
+> SCENE 2 (3–6 SECONDS):
+> The Black Warrior launches a powerful punch. The Green Warrior blocks the attack with his forearm. The camera captures an intense close-up of their helmets and armor.
+>
+> SCENE 3 (6–9 SECONDS):
+> Both warriors exchange fast punches, powerful kicks, and martial arts combinations. The Green Warrior dodges an attack and counters with a powerful strike.
+>
+> SCENE 4 (9–12 SECONDS):
+> The Black Warrior grabs the Green Warrior and pushes him backward. The Green Warrior regains balance and delivers a powerful counterattack. Sparks fly as their armored fists collide.
+>
+> SCENE 5 (12–15 SECONDS):
+> The Green Warrior delivers a spectacular final punch. The Black Warrior stumbles backward. End with a dramatic cinematic shot of both warriors facing each other, ready for another bat…
+
+### E3 · 金甲骑士在废墟教堂中抵御恶魔
 
 - Creator: @itsSaira_1
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-0-3s-opening-shot-low-angle-wide-close-up-of-a-wounded-woman-lying-on-a-crac-da74981b52ae) · [finished media](https://media.goodcase.ai/cases/845e7ff323a0.mp4) · [poster](https://media.goodcase.ai/cases/5c410994d4f4.jpg) · [original source](https://x.com/itsSaira_1/status/2111672000200724504)
@@ -31,7 +99,7 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 >
 > 18–20s | Energy impact: The white magical blast expands into a brilliant screen-filling flash. Strong bl…
 
-### E2 · 黑衣剑客烈焰横扫暗影兽群
+### E4 · 黑衣剑客烈焰横扫暗影兽群
 
 - Creator: @itsSaira_1
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-cinematic-dark-fantasy-wuxia-action-scene-low-angle-dynamic-tracking-shot-756b1234acd9) · [finished media](https://media.goodcase.ai/cases/c49cb4626203.mp4) · [poster](https://media.goodcase.ai/cases/6304957c914f.jpg) · [original source](https://x.com/itsSaira_1/status/2099006619988459985)
@@ -45,7 +113,7 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 > #aicreater
 > #seedance25
 
-### E3 · 未来公路上的机车与超跑追逐
+### E5 · 未来公路上的机车与超跑追逐
 
 - Creator: @itsSaira_1
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-cinematic-photorealistic-sci-fi-action-sequence-moody-desaturated-color-grade-edfd133b78ea) · [finished media](https://media.goodcase.ai/cases/750a092b1670.mp4) · [poster](https://media.goodcase.ai/cases/1917351d85cd.jpg) · [original source](https://x.com/itsSaira_1/status/2104064261005709551)
@@ -74,7 +142,7 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 >
 > Negative prompt: blurry, low quality, distorted proportions, extra limbs, deformed hands, warped motorcycle frame, flickering lights, inconsistent lighting, cartoonish, low-…
 
-### E4 · 末日公路女骑士逃离外星战舰
+### E6 · 末日公路女骑士逃离外星战舰
 
 - Creator: @itsSaira_1
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-cinematic-short-film-46-sec-16-9-photorealistic-hollywood-sci-fi-action-dys-dae506414152) · [finished media](https://media.goodcase.ai/cases/d7ba735094ad.mp4) · [poster](https://media.goodcase.ai/cases/b48c78c785ba.jpg) · [original source](https://x.com/itsSaira_1/status/2104789066562547945)
@@ -96,7 +164,7 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 > 11 (24-26s): Driver POV down the highway, collapsed overpass and debris ahead, lone black car in the lane.
 > 12 (27-28s): Wide side shot, bike launch…
 
-### E5 · 少女以异能摧毁坦克军团
+### E7 · 少女以异能摧毁坦克军团
 
 - Creator: @itsSaira_1
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-global-continuity-photorealistic-cinematic-16-9-834ae3f7de05) · [finished media](https://media.goodcase.ai/cases/e90172ccddd5.mp4) · [poster](https://media.goodcase.ai/cases/e28bdc9038b1.jpg) · [original source](https://x.com/itsSaira_1/status/2101205826895827053)
@@ -133,11 +201,13 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 
 | Case | Creator | GoodCase evidence | Finished media | Original source | Card |
 | --- | --- | --- | --- | --- | --- |
-| 金甲骑士在废墟教堂中抵御恶魔 | @itsSaira_1 | [GoodCase](https://goodcase.ai/cases/seedance-2-5-0-3s-opening-shot-low-angle-wide-close-up-of-a-wounded-woman-lying-on-a-crac-da74981b52ae) | [Media](https://media.goodcase.ai/cases/845e7ff323a0.mp4) | [Original](https://x.com/itsSaira_1/status/2111672000200724504) | E1 |
-| 黑衣剑客烈焰横扫暗影兽群 | @itsSaira_1 | [GoodCase](https://goodcase.ai/cases/seedance-cinematic-dark-fantasy-wuxia-action-scene-low-angle-dynamic-tracking-shot-756b1234acd9) | [Media](https://media.goodcase.ai/cases/c49cb4626203.mp4) | [Original](https://x.com/itsSaira_1/status/2099006619988459985) | E2 |
-| 未来公路上的机车与超跑追逐 | @itsSaira_1 | [GoodCase](https://goodcase.ai/cases/seedance-cinematic-photorealistic-sci-fi-action-sequence-moody-desaturated-color-grade-edfd133b78ea) | [Media](https://media.goodcase.ai/cases/750a092b1670.mp4) | [Original](https://x.com/itsSaira_1/status/2104064261005709551) | E3 |
-| 末日公路女骑士逃离外星战舰 | @itsSaira_1 | [GoodCase](https://goodcase.ai/cases/seedance-cinematic-short-film-46-sec-16-9-photorealistic-hollywood-sci-fi-action-dys-dae506414152) | [Media](https://media.goodcase.ai/cases/d7ba735094ad.mp4) | [Original](https://x.com/itsSaira_1/status/2104789066562547945) | E4 |
-| 少女以异能摧毁坦克军团 | @itsSaira_1 | [GoodCase](https://goodcase.ai/cases/seedance-global-continuity-photorealistic-cinematic-16-9-834ae3f7de05) | [Media](https://media.goodcase.ai/cases/e90172ccddd5.mp4) | [Original](https://x.com/itsSaira_1/status/2101205826895827053) | E5 |
+| 黑暗中世纪骑士动画提示词 | @itsSaira_1 | [GoodCase](https://goodcase.ai/cases/case-1f52d26f0cc2) | [Media](https://media.goodcase.ai/cases/0cc28dc97505.mp4) | [Original](https://x.com/itsSaira_1/status/2125830511646081486) | E1 |
+| 废墟摩天楼中绿甲与黑甲对决 | @itsSaira_1 | [GoodCase](https://goodcase.ai/cases/itssaira-1-seedance-2-5-ai-8facd8296d5f) | [Media](https://media.goodcase.ai/cases/7ada8e144d49.mp4) | [Original](https://x.com/itsSaira_1/status/2126543654114267208) | E2 |
+| 金甲骑士在废墟教堂中抵御恶魔 | @itsSaira_1 | [GoodCase](https://goodcase.ai/cases/seedance-2-5-0-3s-opening-shot-low-angle-wide-close-up-of-a-wounded-woman-lying-on-a-crac-da74981b52ae) | [Media](https://media.goodcase.ai/cases/845e7ff323a0.mp4) | [Original](https://x.com/itsSaira_1/status/2111672000200724504) | E3 |
+| 黑衣剑客烈焰横扫暗影兽群 | @itsSaira_1 | [GoodCase](https://goodcase.ai/cases/seedance-cinematic-dark-fantasy-wuxia-action-scene-low-angle-dynamic-tracking-shot-756b1234acd9) | [Media](https://media.goodcase.ai/cases/c49cb4626203.mp4) | [Original](https://x.com/itsSaira_1/status/2099006619988459985) | E4 |
+| 未来公路上的机车与超跑追逐 | @itsSaira_1 | [GoodCase](https://goodcase.ai/cases/seedance-cinematic-photorealistic-sci-fi-action-sequence-moody-desaturated-color-grade-edfd133b78ea) | [Media](https://media.goodcase.ai/cases/750a092b1670.mp4) | [Original](https://x.com/itsSaira_1/status/2104064261005709551) | E5 |
+| 末日公路女骑士逃离外星战舰 | @itsSaira_1 | [GoodCase](https://goodcase.ai/cases/seedance-cinematic-short-film-46-sec-16-9-photorealistic-hollywood-sci-fi-action-dys-dae506414152) | [Media](https://media.goodcase.ai/cases/d7ba735094ad.mp4) | [Original](https://x.com/itsSaira_1/status/2104789066562547945) | E6 |
+| 少女以异能摧毁坦克军团 | @itsSaira_1 | [GoodCase](https://goodcase.ai/cases/seedance-global-continuity-photorealistic-cinematic-16-9-834ae3f7de05) | [Media](https://media.goodcase.ai/cases/e90172ccddd5.mp4) | [Original](https://x.com/itsSaira_1/status/2101205826895827053) | E7 |
 
 ## Derivation boundary
 

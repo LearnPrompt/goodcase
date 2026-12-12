@@ -1,6 +1,6 @@
 # Case evidence
 
-This workflow is derived from 52 published Cases across 45 creators.
+This workflow is derived from 69 published Cases across 58 creators.
 
 ## Operating rule
 
@@ -173,16 +173,16 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | 雨夜霓虹中的白脸角色与悬疑抉择 | @fuckscales | [GoodCase](https://goodcase.ai/cases/claude-code-these-what-would-you-do-animated-stories-might-be-the-next-big-thing-on-ig-rn-710f43bb6af7) | [Media](https://media.goodcase.ai/cases/6b6262d48d08.mp4) | [Original](https://x.com/fuckscales/status/2119499299163922738) | E8 |
 | 热气球少年穿越八个奇幻世界 | @0xMovez | [GoodCase](https://goodcase.ai/cases/claude-fable-5-2-create-a-3d-animated-short-film-for-the-web-3a5e16c5ac79) | [Media](https://media.goodcase.ai/cases/84e6473eee5b.mp4) | [Original](https://x.com/0xMovez/status/2121001440470577157) | E— |
 | 波拉波拉泻湖水上飞机降落对比 | @eliadele | [GoodCase](https://goodcase.ai/cases/eliadele-claude-opus-5-5-claude-fable-5-2-gpt-6-2-astra-gemini-4-neon-ai-781cd76b35b5) | [Media](https://media.goodcase.ai/cases/67b50b3ed20b.mp4) | [Original](https://x.com/eliadele/status/2123878763624857693) | E— |
+| 白发精灵灵火觉醒化九尾狐神 | @aimikoda | [GoodCase](https://goodcase.ai/cases/grok-imagine-prestige-theatrical-2d-anime-fused-with-extreme-high-sakuga-spiritual-awakening-54805c1a539b) | [Media](https://media.goodcase.ai/cases/e90671249bee.mp4) | [Original](https://x.com/aimikoda/status/2128465932389330977) | E— |
 | 街头球场变向突破暴扣 | @im_shahid7 | [GoodCase](https://goodcase.ai/cases/im-shahid7-seedance-ai-398c9aa37acf) | [Media](https://media.goodcase.ai/cases/8d884fea7647.mp4) | [Original](https://x.com/im_shahid7/status/2092933907218092451) | E— |
+| 废墟摩天楼中绿甲与黑甲对决 | @itsSaira_1 | [GoodCase](https://goodcase.ai/cases/itssaira-1-seedance-2-5-ai-8facd8296d5f) | [Media](https://media.goodcase.ai/cases/7ada8e144d49.mp4) | [Original](https://x.com/itsSaira_1/status/2126543654114267208) | E— |
+| 古院四季：雪梅听雨与莲影 | @GlitterPixely | [GoodCase](https://goodcase.ai/cases/kling-settings-kling-image-4-0-series-mode-9-16-output-6-2k-hd-or-4k-8k-e0950d6c9a8d) | [Media](https://media.goodcase.ai/cases/a96234fc8cc4.mp4) | [Original](https://x.com/GlitterPixely/status/2126112981725356305) | E— |
+| 维港夜景穿越机贴水狂飙后拔升 | @leaf_sanren | [GoodCase](https://goodcase.ai/cases/leaf-sanren-gemini-4-neon-ai-df9eb1753ae1) | [Media](https://media.goodcase.ai/cases/5fb925a716f3.mp4) | [Original](https://x.com/leaf_sanren/status/2126944249136730359) | E— |
 | 红超跑化机甲公路激战紫眼异兽 | @laviniavelle | [GoodCase](https://goodcase.ai/cases/minimax-h3-cinematic-action-scene-on-a-multi-lane-city-highway-surrounded-by-skyscrapers-a-a27ebf755615) | [Media](https://media.goodcase.ai/cases/34d5272e2ff2.mp4) | [Original](https://x.com/laviniavelle/status/2120011460541632964) | E— |
 | 粉黑街头少女极限跑酷揭幕 | @AIwithJessica | [GoodCase](https://goodcase.ai/cases/minimax-h3-create-an-explosive-motion-graphics-driven-character-reveal-trailer-in-16-9-e-8086c66abb14) | [Media](https://media.goodcase.ai/media/video/minimax-h3-create-an-explosive-motion-graphics-driven-character-reveal-trailer-in-16-9-e-8086c66abb14.mp4) | [Original](https://x.com/AIwithJessica/status/2094944595511779578) | E— |
+| 罗马军团步兵分阶段装配并握矛 | @0xKense1 | [GoodCase](https://goodcase.ai/cases/minimax-h3-full-prompt-claude-code-blender-opus-5-5-353b5cf82222) | [Media](https://media.goodcase.ai/cases/ef65373e8317.mp4) | [Original](https://x.com/0xKense1/status/2129585502839812117) | E— |
+| MiniMax：用threejs生成一个秦始皇坐喜羊羊儿童摇摇车，要有精致逼真的高精度建模 | @UFO2002616 | [GoodCase](https://goodcase.ai/cases/minimax-threejs-fb6f8e949c82) | [Media](https://media.goodcase.ai/cases/18e9fcfaebbf.mp4) | [Original](https://x.com/UFO2002616/status/2128651427119796379) | E— |
 | 女孩被萌犬追成街头跑酷 | @MissDelulu9 | [GoodCase](https://goodcase.ai/cases/missdelulu9-seedance-ai-cc2834a3dc87) | [Media](https://media.goodcase.ai/media/video/missdelulu9-seedance-ai-cc2834a3dc87.mp4) | [Original](https://x.com/MissDelulu9/status/2092578120591446348) | E— |
-| 女子车手险胜山地自行车决赛 | @nawalsehar | [GoodCase](https://goodcase.ai/cases/nawalsehar-seedance-ai-9cff7acb6229) | [Media](https://media.goodcase.ai/media/video/nawalsehar-seedance-ai-9cff7acb6229.mp4) | [Original](https://x.com/nawalsehar/status/2094294374381441152) | E— |
-| Seedance 单板滑雪地形公园流畅滑行短片 | @nawalsehar | [GoodCase](https://goodcase.ai/cases/nawalsehar-seedance-ai-e50de3d2896e) | [Media](https://media.goodcase.ai/media/video/nawalsehar-seedance-ai-e50de3d2896e.mp4) | [Original](https://x.com/nawalsehar/status/2088854230626865490) | E— |
-| PixVerse：A beautiful young woman in a light pink floral mini dress dances gracefully and… | @Rizi_ru | [GoodCase](https://goodcase.ai/cases/pixverse-a-beautiful-young-woman-in-a-light-pink-floral-mini-dress-dances-gracefully-and-d63234254086) | [Media](https://media.goodcase.ai/cases/d4f1fc2ccfc0.mp4) | [Original](https://x.com/Rizi_ru/status/2123704202946085118) | E— |
-| 捡到钱立刻花掉的街头反转喜剧 | @john87445528 | [GoodCase](https://goodcase.ai/cases/seedance-14-77-9-16-576-1024-30fps-de6ac984ad6a) | [Media](https://media.goodcase.ai/cases/e919fe07e326.mp4) | [Original](https://x.com/john87445528/status/2097656268856905862) | E— |
-| 侧光近景中她从闭眼到含泪对视 | @bobolv235824 | [GoodCase](https://goodcase.ai/cases/seedance-15-9-16-441779df73c2) | [Media](https://media.goodcase.ai/cases/1c1f72ece496.mp4) | [Original](https://x.com/bobolv235824/status/2124053546828259606) | E— |
-| 水上闯关决胜前意外落水 | @Inshrah_ali_ | [GoodCase](https://goodcase.ai/cases/seedance-15-second-ultra-realistic-live-water-game-show-scene-ad357b3bb052) | [Media](https://media.goodcase.ai/cases/050883318d18.mp4) | [Original](https://x.com/Inshrah_ali_/status/2098621065039647016) | E— |
 
 ## Derivation boundary
 

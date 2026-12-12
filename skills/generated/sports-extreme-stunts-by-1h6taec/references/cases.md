@@ -1,12 +1,35 @@
 # Case evidence
 
-This is an unofficial synthesis of a recurring method found in 3 published Cases attributed to Viniai_. It is not an official Skill from that creator.
+This is an unofficial synthesis of a recurring method found in 4 published Cases attributed to Viniai_. It is not an official Skill from that creator.
 
 ## Operating rule
 
 Choose one evidence card below as the anchor before drafting. Inspect its finished media, then state which traits will be preserved, replaced, and avoided. A title match alone is not evidence.
 
-### E1 · 卡通小动物从湿地悬崖跌落逃入海中
+### E1 · 暴雨中霸王龙把蛋交给挪亚
+
+- Creator: @Viniai_
+- Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-characters-keep-identical-in-every-shot-1b98dfc0d247) · [finished media](https://media.goodcase.ai/cases/5430dfd67941.mp4) · [poster](https://media.goodcase.ai/cases/e6054ee8b421.jpg) · [original source](https://x.com/Viniai_/status/2126281185588555807)
+- Summary: This AI video is an Absolute Masterpiece🔥 Opus 5.5 with Seedance 2.5 is unbelievablev Prompt below:
+- Prompt excerpt:
+
+> Prompt :
+>
+> STYLE + CHARACTER LOCK
+>
+> Style: photorealistic epic biblical film, dark moody overcast sky, muted desaturated grey-brown colour grade, soft diffused stormy light, light drizzle and mist, a flat muddy wet plain stretching to the horizon, anamorphic 35mm cinematic look, shallow depth of field, slow deliberate camera moves, 16:9, 24fps, no text, no subtitles.
+> Characters (keep identical in every shot):
+> NOAH – old man around 70, long wavy grey hair, long thick grey-white beard, weathered wrinkled face, pale blue eyes, rough beige-grey woven linen tunic, wooden walking staff.
+> T-REX – huge realistic Tyrannosaurus rex, dark grey-brown scaly skin with bumpy ridges over the eyes, glowing amber-orange eyes with slit pupils, rows of sharp teeth, gentle sad behaviour (not aggressive).
+> EGG – one big smooth cream-white dinosaur egg, about the size of a large beach ball.
+> ARK – enormous dark weathered wooden ark with iron-studded planks, a big wooden ramp to a doorway, a small square shuttered window, a warm lantern glow inside.
+> Sound (always): loud, crisp, full-range cinematic sound design — heavy dinosaur footsteps that shake the ground, deep breathing and soft rumbling purrs, wood creaking, rain and wind, rolling thunder, a huge emotional roar, crashing waves, an emotional orchestral score with low strings, choir and solo cello, deep clean bass, no muffled audio, no dialogue.
+>
+> Clip 1 (0:00–0:15)
+>
+> Low wide shot at the base of the ARK: the T-REX's huge legs walk past camera toward the wooden ramp, carrying the EGG gently in its mouth, while a pair of giraffes and an elephant walk…
+
+### E2 · 卡通小动物从湿地悬崖跌落逃入海中
 
 - Creator: @Viniai_
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-characters-keep-identical-in-every-shot-20450b673cf1) · [finished media](https://media.goodcase.ai/cases/3bc65c6fc3b0.mp4) · [poster](https://media.goodcase.ai/cases/36cf5c70e1f5.jpg) · [original source](https://x.com/Viniai_/status/2125068089830347155)
@@ -29,7 +52,7 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 >
 > High on a mossy cliff edge above a wide wetland valley, a twig nest with big speckled eggs. FROG clings to the rock, stretching for the eggs with greedy eyes; PIG and HAMSTER peek over the ledge behind him. A huge bald eagle dives out of the clouds straight at camera, wings spread wide, and snatches PIG in its talons; PIG grabs FROG's leg, HAMSTER clings on top — a dangling chain of three swinging through the open sky. The…
 
-### E2 · 废墟浅海上女剑士大战骷髅怨灵
+### E3 · 废墟浅海上女剑士大战骷髅怨灵
 
 - Creator: @Viniai_
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-cinematic-dark-fantasy-battle-16-9-50s-built-in-4-shots-12-13s-each-4b8303bc6bc1) · [finished media](https://media.goodcase.ai/cases/f07f21192c39.mp4) · [poster](https://media.goodcase.ai/cases/19a7eeea90df.jpg) · [original source](https://x.com/Viniai_/status/2122916879824306422)
@@ -50,7 +73,7 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 >
 > SHOT 1 (0–13s): Wide low angle. Heroine kneels in water, sword drawn. The wraith dives at her out of black smoke. She rolls; it smashes through a palisade, wood explodes. It swings its chains, she dodges, they clash. Fast push-in to an extreme close-up of the glowing ribcage as her blade stabs into it, embers burst…
 
-### E3 · 幼兽变身载具追逐草原天空与海底
+### E4 · 幼兽变身载具追逐草原天空与海底
 
 - Creator: @Viniai_
 - Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-style-characters-b6d70915c72e) · [finished media](https://media.goodcase.ai/cases/e866cf4b0a2d.mp4) · [poster](https://media.goodcase.ai/cases/5891f07bc6c3.jpg) · [original source](https://x.com/Viniai_/status/2124340476136525832)
@@ -73,9 +96,10 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 
 | Case | Creator | GoodCase evidence | Finished media | Original source | Card |
 | --- | --- | --- | --- | --- | --- |
-| 卡通小动物从湿地悬崖跌落逃入海中 | @Viniai_ | [GoodCase](https://goodcase.ai/cases/seedance-2-5-characters-keep-identical-in-every-shot-20450b673cf1) | [Media](https://media.goodcase.ai/cases/3bc65c6fc3b0.mp4) | [Original](https://x.com/Viniai_/status/2125068089830347155) | E1 |
-| 废墟浅海上女剑士大战骷髅怨灵 | @Viniai_ | [GoodCase](https://goodcase.ai/cases/seedance-2-5-cinematic-dark-fantasy-battle-16-9-50s-built-in-4-shots-12-13s-each-4b8303bc6bc1) | [Media](https://media.goodcase.ai/cases/f07f21192c39.mp4) | [Original](https://x.com/Viniai_/status/2122916879824306422) | E2 |
-| 幼兽变身载具追逐草原天空与海底 | @Viniai_ | [GoodCase](https://goodcase.ai/cases/seedance-2-5-style-characters-b6d70915c72e) | [Media](https://media.goodcase.ai/cases/e866cf4b0a2d.mp4) | [Original](https://x.com/Viniai_/status/2124340476136525832) | E3 |
+| 暴雨中霸王龙把蛋交给挪亚 | @Viniai_ | [GoodCase](https://goodcase.ai/cases/seedance-2-5-characters-keep-identical-in-every-shot-1b98dfc0d247) | [Media](https://media.goodcase.ai/cases/5430dfd67941.mp4) | [Original](https://x.com/Viniai_/status/2126281185588555807) | E1 |
+| 卡通小动物从湿地悬崖跌落逃入海中 | @Viniai_ | [GoodCase](https://goodcase.ai/cases/seedance-2-5-characters-keep-identical-in-every-shot-20450b673cf1) | [Media](https://media.goodcase.ai/cases/3bc65c6fc3b0.mp4) | [Original](https://x.com/Viniai_/status/2125068089830347155) | E2 |
+| 废墟浅海上女剑士大战骷髅怨灵 | @Viniai_ | [GoodCase](https://goodcase.ai/cases/seedance-2-5-cinematic-dark-fantasy-battle-16-9-50s-built-in-4-shots-12-13s-each-4b8303bc6bc1) | [Media](https://media.goodcase.ai/cases/f07f21192c39.mp4) | [Original](https://x.com/Viniai_/status/2122916879824306422) | E3 |
+| 幼兽变身载具追逐草原天空与海底 | @Viniai_ | [GoodCase](https://goodcase.ai/cases/seedance-2-5-style-characters-b6d70915c72e) | [Media](https://media.goodcase.ai/cases/e866cf4b0a2d.mp4) | [Original](https://x.com/Viniai_/status/2124340476136525832) | E4 |
 
 ## Derivation boundary
 

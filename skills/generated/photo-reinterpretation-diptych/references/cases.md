@@ -1,6 +1,6 @@
 # Case evidence
 
-This workflow is derived from 13 published Cases across 9 creators.
+This workflow is derived from 14 published Cases across 10 creators.
 
 ## Operating rule
 
@@ -199,6 +199,7 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | 暖阳场景的摄影与手绘双联海报 | @ChillaiKalan__ | [GoodCase](https://goodcase.ai/cases/nano-banana-create-a-premium-editorial-poster-featuring-a-two-part-visual-composition-7ae4da60ca4d) | [Media](https://media.goodcase.ai/cases/3eaa7367596a.jpg) | [Original](https://x.com/ChillaiKalan__/status/2111332272670417236) | E— |
 | 摄影与黑白手绘上下对照海报 | @ChillaiKalan__ | [GoodCase](https://goodcase.ai/cases/nano-banana-using-the-uploaded-reference-image-create-a-single-high-resolution-vertical-2-f58410d7ed67) | [Media](https://media.goodcase.ai/cases/9a5b3bf2a127.jpg) | [Original](https://x.com/ChillaiKalan__/status/2110581440085987751) | E— |
 | 搞笑丑涂鸦 | @oggii_0 | [GoodCase](https://goodcase.ai/cases/real-case-09-oggii-0) | [Media](https://media.goodcase.ai/media/goodcase/Xnip2026-05-17_17-34-13.jpg) | [Original](https://x.com/oggii_0/status/2055125487014564227) | E— |
+| 红椅客厅与竖棱玻璃折射双联海报 | @sipteaandcoffee | [GoodCase](https://goodcase.ai/cases/sipteaandcoffee-gpt-image-2-6-ai-f4f9d88b668f) | [Media](https://media.goodcase.ai/cases/dd5fe66546c4.jpg) | [Original](https://x.com/sipteaandcoffee/status/2129472697986089275) | E— |
 
 ## Derivation boundary
 
