@@ -1,6 +1,6 @@
 # Case evidence
 
-This workflow is derived from 11 published Cases across 9 creators.
+This workflow is derived from 12 published Cases across 10 creators.
 
 ## Operating rule
 
@@ -45,7 +45,16 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 > - no outfit changes
 > - no character…
 
-### E2 · Seedance 2.5 假装 DJ：三个女孩的夜派对短片
+### E2 · A Music Video About Humanity
+
+- Creator: @nayuengin
+- Evidence: [GoodCase](https://goodcase.ai/cases/a-music-video-about-humanity) · [finished media](https://media.goodcase.ai/cases/df15ac3338e3.mp4) · [poster](https://media.goodcase.ai/cases/523c0d50c8e4.jpg) · [original source](https://x.com/nayuengin/status/2131495293971832968)
+- Summary: Quoted prompt · A Music Video About Humanity
+- Prompt excerpt:
+
+> 人類をテーマにした信じられないくらいエモい歌詞を書いて、SunoMCPで曲にしてみてください。あなたが良いと思った曲を採用してみてください。そしてそのMVまで作ってください。
+
+### E3 · Seedance 2.5 假装 DJ：三个女孩的夜派对短片
 
 - Creator: @AIwithJessica
 - Evidence: [GoodCase](https://goodcase.ai/cases/aiwithjessica-seedance-ai-f519acb4b6b4) · [finished media](https://media.goodcase.ai/media/video/aiwithjessica-seedance-ai-f519acb4b6b4.mp4) · [poster](https://media.goodcase.ai/media/poster/aiwithjessica-seedance-ai-f519acb4b6b4.jpg) · [original source](https://x.com/AIwithJessica/status/2088855031864832096)
@@ -68,7 +77,7 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 >
 > THE FESTIVAL: Ibiza open-air electronic fe…
 
-### E3 · Cyberpunk Holographic Dance Performance
+### E4 · Cyberpunk Holographic Dance Performance
 
 - Creator: @Aqsahere_
 - Evidence: [GoodCase](https://goodcase.ai/cases/cyberpunk-holographic-dance-performance) · [finished media](https://media.goodcase.ai/cases/38bbb61967d1.mp4) · [poster](https://media.goodcase.ai/cases/5ee3737281f4.jpg) · [original source](https://x.com/Aqsahere_/status/2087386090315616601)
@@ -91,7 +100,7 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 >
 > Ending: The final geometric frame closes around her fac…
 
-### E4 · iPhone-shot Street Dance Music Video
+### E5 · iPhone-shot Street Dance Music Video
 
 - Creator: @applete77191758
 - Evidence: [GoodCase](https://goodcase.ai/cases/iphone-shot-street-dance-music-video) · [finished media](https://media.goodcase.ai/cases/f55826cdc6bb.mp4) · [poster](https://media.goodcase.ai/cases/16039c423213.jpg) · [original source](https://x.com/applete77191758/status/2087212818047340844)
@@ -124,7 +133,7 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 > The camera operator continuously BACKTRACKS in front of the dancer while filming her.
 > The camera moves backward along the city street while keeping the main da…
 
-### E5 · 双女主日系音乐短片
+### E6 · 双女主日系音乐短片
 
 - Creator: @AiwithElisia
 - Evidence: [GoodCase](https://goodcase.ai/cases/kling-from-a-simple-idea-to-a-complete-1-minute-japanese-music-video-with-mcp-6a56f0a6b818) · [finished media](https://media.goodcase.ai/cases/13bb54f087ab.mp4) · [poster](https://media.goodcase.ai/cases/54577d0efb19.jpg) · [original source](https://x.com/AiwithElisia/status/2098356018304762023)
@@ -139,7 +148,7 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 >
 > Help me create a 1-minute Japanese music video using Girl A and Girl B from the Kling MCP Elements. Generate a complete 1-minute Japanese song without splitting it into segments. You may also search online for any skills or approaches better suited to making music videos. Use the Kling MCP.
 
-### E6 · Mind-blown. One shot
+### E7 · Mind-blown. One shot
 
 - Creator: @lepadphone
 - Evidence: [GoodCase](https://goodcase.ai/cases/mind-blown-one-shot) · [finished media](https://media.goodcase.ai/cases/b2f67795e835.webm) · [poster](https://media.goodcase.ai/cases/f47b714c6d95.jpg) · [original source](https://x.com/lepadphone/status/2084639330967208177)
@@ -164,7 +173,7 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 > [Restrictions]
 > No character changes, extra people, random text, subtitles, logos, outfit changes, bad anatomy, flat camera angles, or meaningless flashes.
 
-### E7 · 黄幕霓彩残影舞者
+### E8 · 黄幕霓彩残影舞者
 
 - Creator: @aimikoda
 - Evidence: [GoodCase](https://goodcase.ai/cases/minimax-h3-15-second-experimental-anime-fashion-film-401628f272b2) · [finished media](https://media.goodcase.ai/cases/90c51caa7d13.mp4) · [poster](https://media.goodcase.ai/cases/1995cedb6b33.jpg) · [original source](https://x.com/aimikoda/status/2097001707683119410)
@@ -179,40 +188,19 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 >
 > The camera dances in counterpoint: skim backward at ankle height through advancing footwork, whip…
 
-### E8 · Seedance 2.5 涩谷街头K-pop舞蹈同步字幕
-
-- Creator: @Just_sharon7
-- Evidence: [GoodCase](https://goodcase.ai/cases/seedance-2-5-k-pop-87e2d00e2fe8) · [finished media](https://media.goodcase.ai/media/video/seedance-2-5-k-pop-87e2d00e2fe8.mp4) · [poster](https://media.goodcase.ai/media/poster/seedance-2-5-k-pop-87e2d00e2fe8.jpg) · [original source](https://x.com/Just_sharon7/status/2086067758970851614)
-- Summary: Seedance 2.5 生成的涩谷街头K-pop快闪翻跳视频，四名舞者依次变换菱形、横排、V字三种队形完成舞蹈段落。画面叠加与舞点精确同步的复古大字字幕，逐句随节拍淡入淡出。
-- Prompt excerpt:
-
-> 30-SECOND K-POP PUBLIC DANCE COVER — SHIBUYA, TOKYO (with synced typography)
-> Generate a 30-second horizontal 4:3 realistic live-action K-pop girl group public dance cover video, using the provided first frame as the exact visual starting point, with retro bold-typography captions appearing in sync with the choreography, styled like halftone poster-text overlays (bold condensed display font, high-contrast color against the scene, subtle grain texture matching the background).
-> TYPOGRAPHY STYLE
-> Font: bold condensed display, poster-style
-> Placement: upper third or side margin, never covering faces or hands
-> Animation: quick fade/slide-in synced to the beat, holds for its duration, clean fade-out before the next line
-> Color: high-contrast against Tokyo evening tones (cream/gold/white lettering with soft drop shadow)
-> One line active on screen at a time
-> SCENE & LOCATION
-> Shibuya street, Tokyo, Japan, natural evening light, authentic public dance-cover environment — kanji/hiragana/katakana shop signs, convenience stores, cafés, boutiques, vending machines, parked bicycles, overhead wires, glass reflections, soft neon beginning to glow, blurred distant pedestrians. No recognizable logos or brand signage.
-> FRAME & CAMERA
-> Horizontal 4:3, fixed frontal camera, eye-level, ~5 meters distance, full-body framing, stable documentary style. Subtle push-in only during RINA's highlight, then returns to full frame. No cuts, rotation, extreme zooms, or handheld shake.
-> CHARACTERS — EXACTLY 4 DANCERS
-> RINA (center): long straight black hair, babypink cropped racing jacket, ivory crop top, charcoal cargo…
-
 ## Evidence index
 
 | Case | Creator | GoodCase evidence | Finished media | Original source | Card |
 | --- | --- | --- | --- | --- | --- |
 | 角色卡点闪切五个场景 | @aimikoda | [GoodCase](https://goodcase.ai/cases/241802-caf372001e08) | [Media](https://media.goodcase.ai/cases/972163827ce4.webm) | [Original](https://x.com/aimikoda/status/2086553240448241802) | E1 |
-| Seedance 2.5 假装 DJ：三个女孩的夜派对短片 | @AIwithJessica | [GoodCase](https://goodcase.ai/cases/aiwithjessica-seedance-ai-f519acb4b6b4) | [Media](https://media.goodcase.ai/media/video/aiwithjessica-seedance-ai-f519acb4b6b4.mp4) | [Original](https://x.com/AIwithJessica/status/2088855031864832096) | E2 |
-| Cyberpunk Holographic Dance Performance | @Aqsahere_ | [GoodCase](https://goodcase.ai/cases/cyberpunk-holographic-dance-performance) | [Media](https://media.goodcase.ai/cases/38bbb61967d1.mp4) | [Original](https://x.com/Aqsahere_/status/2087386090315616601) | E3 |
-| iPhone-shot Street Dance Music Video | @applete77191758 | [GoodCase](https://goodcase.ai/cases/iphone-shot-street-dance-music-video) | [Media](https://media.goodcase.ai/cases/f55826cdc6bb.mp4) | [Original](https://x.com/applete77191758/status/2087212818047340844) | E4 |
-| 双女主日系音乐短片 | @AiwithElisia | [GoodCase](https://goodcase.ai/cases/kling-from-a-simple-idea-to-a-complete-1-minute-japanese-music-video-with-mcp-6a56f0a6b818) | [Media](https://media.goodcase.ai/cases/13bb54f087ab.mp4) | [Original](https://x.com/AiwithElisia/status/2098356018304762023) | E5 |
-| Mind-blown. One shot | @lepadphone | [GoodCase](https://goodcase.ai/cases/mind-blown-one-shot) | [Media](https://media.goodcase.ai/cases/b2f67795e835.webm) | [Original](https://x.com/lepadphone/status/2084639330967208177) | E6 |
-| 黄幕霓彩残影舞者 | @aimikoda | [GoodCase](https://goodcase.ai/cases/minimax-h3-15-second-experimental-anime-fashion-film-401628f272b2) | [Media](https://media.goodcase.ai/cases/90c51caa7d13.mp4) | [Original](https://x.com/aimikoda/status/2097001707683119410) | E7 |
-| Seedance 2.5 涩谷街头K-pop舞蹈同步字幕 | @Just_sharon7 | [GoodCase](https://goodcase.ai/cases/seedance-2-5-k-pop-87e2d00e2fe8) | [Media](https://media.goodcase.ai/media/video/seedance-2-5-k-pop-87e2d00e2fe8.mp4) | [Original](https://x.com/Just_sharon7/status/2086067758970851614) | E8 |
+| A Music Video About Humanity | @nayuengin | [GoodCase](https://goodcase.ai/cases/a-music-video-about-humanity) | [Media](https://media.goodcase.ai/cases/df15ac3338e3.mp4) | [Original](https://x.com/nayuengin/status/2131495293971832968) | E2 |
+| Seedance 2.5 假装 DJ：三个女孩的夜派对短片 | @AIwithJessica | [GoodCase](https://goodcase.ai/cases/aiwithjessica-seedance-ai-f519acb4b6b4) | [Media](https://media.goodcase.ai/media/video/aiwithjessica-seedance-ai-f519acb4b6b4.mp4) | [Original](https://x.com/AIwithJessica/status/2088855031864832096) | E3 |
+| Cyberpunk Holographic Dance Performance | @Aqsahere_ | [GoodCase](https://goodcase.ai/cases/cyberpunk-holographic-dance-performance) | [Media](https://media.goodcase.ai/cases/38bbb61967d1.mp4) | [Original](https://x.com/Aqsahere_/status/2087386090315616601) | E4 |
+| iPhone-shot Street Dance Music Video | @applete77191758 | [GoodCase](https://goodcase.ai/cases/iphone-shot-street-dance-music-video) | [Media](https://media.goodcase.ai/cases/f55826cdc6bb.mp4) | [Original](https://x.com/applete77191758/status/2087212818047340844) | E5 |
+| 双女主日系音乐短片 | @AiwithElisia | [GoodCase](https://goodcase.ai/cases/kling-from-a-simple-idea-to-a-complete-1-minute-japanese-music-video-with-mcp-6a56f0a6b818) | [Media](https://media.goodcase.ai/cases/13bb54f087ab.mp4) | [Original](https://x.com/AiwithElisia/status/2098356018304762023) | E6 |
+| Mind-blown. One shot | @lepadphone | [GoodCase](https://goodcase.ai/cases/mind-blown-one-shot) | [Media](https://media.goodcase.ai/cases/b2f67795e835.webm) | [Original](https://x.com/lepadphone/status/2084639330967208177) | E7 |
+| 黄幕霓彩残影舞者 | @aimikoda | [GoodCase](https://goodcase.ai/cases/minimax-h3-15-second-experimental-anime-fashion-film-401628f272b2) | [Media](https://media.goodcase.ai/cases/90c51caa7d13.mp4) | [Original](https://x.com/aimikoda/status/2097001707683119410) | E8 |
+| Seedance 2.5 涩谷街头K-pop舞蹈同步字幕 | @Just_sharon7 | [GoodCase](https://goodcase.ai/cases/seedance-2-5-k-pop-87e2d00e2fe8) | [Media](https://media.goodcase.ai/media/video/seedance-2-5-k-pop-87e2d00e2fe8.mp4) | [Original](https://x.com/Just_sharon7/status/2086067758970851614) | E— |
 | 霓虹未来舞台K-pop劲舞 | @CaliraVal | [GoodCase](https://goodcase.ai/cases/seedance-a-cinematic-k-pop-dance-performance-on-a-futuristic-dark-stage-illuminated-by-v-a713463472c6) | [Media](https://media.goodcase.ai/media/video/seedance-a-cinematic-k-pop-dance-performance-on-a-futuristic-dark-stage-illuminated-by-v-a713463472c6.mp4) | [Original](https://x.com/CaliraVal/status/2095734903883342292) | E— |
 | 聚光灯下的偶像舞台秀 | @Chaemate_ | [GoodCase](https://goodcase.ai/cases/seedance-use-seedance-2-5-model-j-pop-idol-mv-skill-105b52156ccd) | [Media](https://media.goodcase.ai/cases/0e627478fcfb.mp4) | [Original](https://x.com/Chaemate_/status/2103333680806760472) | E— |
 | Vibrant K-pop Stage Performance | @Just_sharon7 | [GoodCase](https://goodcase.ai/cases/vibrant-k-pop-stage-performance) | [Media](https://media.goodcase.ai/media/video/vibrant-k-pop-stage-performance.mp4) | [Original](https://x.com/Just_sharon7/status/2087744765341159503) | E— |

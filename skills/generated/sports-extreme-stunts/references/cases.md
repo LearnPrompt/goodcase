@@ -1,6 +1,6 @@
 # Case evidence
 
-This workflow is derived from 69 published Cases across 58 creators.
+This workflow is derived from 73 published Cases across 61 creators.
 
 ## Operating rule
 
@@ -173,6 +173,7 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | 雨夜霓虹中的白脸角色与悬疑抉择 | @fuckscales | [GoodCase](https://goodcase.ai/cases/claude-code-these-what-would-you-do-animated-stories-might-be-the-next-big-thing-on-ig-rn-710f43bb6af7) | [Media](https://media.goodcase.ai/cases/6b6262d48d08.mp4) | [Original](https://x.com/fuckscales/status/2119499299163922738) | E8 |
 | 热气球少年穿越八个奇幻世界 | @0xMovez | [GoodCase](https://goodcase.ai/cases/claude-fable-5-2-create-a-3d-animated-short-film-for-the-web-3a5e16c5ac79) | [Media](https://media.goodcase.ai/cases/84e6473eee5b.mp4) | [Original](https://x.com/0xMovez/status/2121001440470577157) | E— |
 | 波拉波拉泻湖水上飞机降落对比 | @eliadele | [GoodCase](https://goodcase.ai/cases/eliadele-claude-opus-5-5-claude-fable-5-2-gpt-6-2-astra-gemini-4-neon-ai-781cd76b35b5) | [Media](https://media.goodcase.ai/cases/67b50b3ed20b.mp4) | [Original](https://x.com/eliadele/status/2123878763624857693) | E— |
+| 雨夜新东京女剑士斩机群与巨械 | @minchoi | [GoodCase](https://goodcase.ai/cases/grok-imagine-grok-imagine-ec7875e0b691) | [Media](https://media.goodcase.ai/cases/75c0a920b2aa.mp4) | [Original](https://x.com/minchoi/status/2129440088258118035) | E— |
 | 白发精灵灵火觉醒化九尾狐神 | @aimikoda | [GoodCase](https://goodcase.ai/cases/grok-imagine-prestige-theatrical-2d-anime-fused-with-extreme-high-sakuga-spiritual-awakening-54805c1a539b) | [Media](https://media.goodcase.ai/cases/e90671249bee.mp4) | [Original](https://x.com/aimikoda/status/2128465932389330977) | E— |
 | 街头球场变向突破暴扣 | @im_shahid7 | [GoodCase](https://goodcase.ai/cases/im-shahid7-seedance-ai-398c9aa37acf) | [Media](https://media.goodcase.ai/cases/8d884fea7647.mp4) | [Original](https://x.com/im_shahid7/status/2092933907218092451) | E— |
 | 废墟摩天楼中绿甲与黑甲对决 | @itsSaira_1 | [GoodCase](https://goodcase.ai/cases/itssaira-1-seedance-2-5-ai-8facd8296d5f) | [Media](https://media.goodcase.ai/cases/7ada8e144d49.mp4) | [Original](https://x.com/itsSaira_1/status/2126543654114267208) | E— |
@@ -182,7 +183,6 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | 粉黑街头少女极限跑酷揭幕 | @AIwithJessica | [GoodCase](https://goodcase.ai/cases/minimax-h3-create-an-explosive-motion-graphics-driven-character-reveal-trailer-in-16-9-e-8086c66abb14) | [Media](https://media.goodcase.ai/media/video/minimax-h3-create-an-explosive-motion-graphics-driven-character-reveal-trailer-in-16-9-e-8086c66abb14.mp4) | [Original](https://x.com/AIwithJessica/status/2094944595511779578) | E— |
 | 罗马军团步兵分阶段装配并握矛 | @0xKense1 | [GoodCase](https://goodcase.ai/cases/minimax-h3-full-prompt-claude-code-blender-opus-5-5-353b5cf82222) | [Media](https://media.goodcase.ai/cases/ef65373e8317.mp4) | [Original](https://x.com/0xKense1/status/2129585502839812117) | E— |
 | MiniMax：用threejs生成一个秦始皇坐喜羊羊儿童摇摇车，要有精致逼真的高精度建模 | @UFO2002616 | [GoodCase](https://goodcase.ai/cases/minimax-threejs-fb6f8e949c82) | [Media](https://media.goodcase.ai/cases/18e9fcfaebbf.mp4) | [Original](https://x.com/UFO2002616/status/2128651427119796379) | E— |
-| 女孩被萌犬追成街头跑酷 | @MissDelulu9 | [GoodCase](https://goodcase.ai/cases/missdelulu9-seedance-ai-cc2834a3dc87) | [Media](https://media.goodcase.ai/media/video/missdelulu9-seedance-ai-cc2834a3dc87.mp4) | [Original](https://x.com/MissDelulu9/status/2092578120591446348) | E— |
 
 ## Derivation boundary
 

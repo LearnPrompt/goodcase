@@ -1,6 +1,6 @@
 # Case evidence
 
-This workflow is derived from 74 published Cases across 49 creators.
+This workflow is derived from 75 published Cases across 50 creators.
 
 ## Operating rule
 
@@ -139,6 +139,7 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | 柠檬饮料广告从发愁构思到成片 | @aiwithaly | [GoodCase](https://goodcase.ai/cases/aiwithaly-ai-24ac923ba765) | [Media](https://media.goodcase.ai/cases/9e96fcf332b1.mp4) | [Original](https://x.com/aiwithaly/status/2127586914618450231) | E8 |
 | Seedance 参考图角色的墨镜耳机 UGC 短片 | @AIwithkhan | [GoodCase](https://goodcase.ai/cases/aiwithkhan-seedance-ai-2ee8c62c7d26) | [Media](https://media.goodcase.ai/media/video/aiwithkhan-seedance-ai-2ee8c62c7d26.mp4) | [Original](https://x.com/AIwithkhan/status/2089686478100341051) | E— |
 | MiniMax H3 参考图驱动的产品时尚短片 | @CaliraVal | [GoodCase](https://goodcase.ai/cases/caliraval-minimax-h3-ai-ccf8d06fad6f) | [Media](https://media.goodcase.ai/media/video/caliraval-minimax-h3-ai-ccf8d06fad6f.mp4) | [Original](https://x.com/CaliraVal/status/2089221706435248245) | E— |
+| 大地香水广告：玻璃瓶、喷雾与模特 | @Caromuffet | [GoodCase](https://goodcase.ai/cases/caromuffet-seedance-2-5-ai-fa50c37d4ed9) | [Media](https://media.goodcase.ai/cases/edc7e649c978.mp4) | [Original](https://x.com/Caromuffet/status/2130718861339337195) | E— |
 | 大理石楼梯唇彩广告 | @AIwithSynthia | [GoodCase](https://goodcase.ai/cases/case-05cc8692de27) | [Media](https://media.goodcase.ai/cases/b637e0c6f931.webm) | [Original](https://x.com/AIwithSynthia/status/2082845923152150697) | E— |
 | 智能手表产品生活方式广告 | @AIwithkhan | [GoodCase](https://goodcase.ai/cases/case-146e12082f4d) | [Media](https://media.goodcase.ai/media/video/case-146e12082f4d.mp4) | [Original](https://x.com/AIwithkhan/status/2080519081959276735) | E— |
 | 夏季饮品商业电影感短片 | @AIwithSynthia | [GoodCase](https://goodcase.ai/cases/case-1f7a27e4c448) | [Media](https://media.goodcase.ai/media/video/case-1f7a27e4c448.mp4) | [Original](https://x.com/AIwithSynthia/status/2081383131668701519) | E— |
@@ -148,7 +149,6 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | 高预算敞篷跑车商业广告 | @Just_sharon7 | [GoodCase](https://goodcase.ai/cases/case-6aa3c63f7d5d) | [Media](https://media.goodcase.ai/cases/604c4a99e8a8.mp4) | [Original](https://x.com/Just_sharon7/status/2111825290150527310) | E— |
 | 触感剪纸风格产品展示 | @thesocialalpha_ | [GoodCase](https://goodcase.ai/cases/case-7aea1313f63b) | [Media](https://media.goodcase.ai/media/video/case-7aea1313f63b.mp4) | [Original](https://x.com/thesocialalpha_/status/2073075642996777159) | E— |
 | 可口可乐时尚转场广告 | @johnAGI168 | [GoodCase](https://goodcase.ai/cases/case-887d0484c2ce) | [Media](https://media.goodcase.ai/media/video/case-887d0484c2ce.mp4) | [Original](https://x.com/johnAGI168/status/2079810430252331482) | E— |
-| 超高端香水电影级广告 | @SadiaMalik182 | [GoodCase](https://goodcase.ai/cases/case-91461617e987) | [Media](https://media.goodcase.ai/cases/2722820a0df4.webm) | [Original](https://x.com/SadiaMalik182/status/2082776032042783085) | E— |
 
 ## Derivation boundary
 

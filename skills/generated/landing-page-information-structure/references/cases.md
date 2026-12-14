@@ -1,6 +1,6 @@
 # Case evidence
 
-This workflow is derived from 65 published Cases across 45 creators.
+This workflow is derived from 66 published Cases across 46 creators.
 
 ## Operating rule
 
@@ -323,6 +323,7 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | AI 婚纱购物与虚拟试穿网站 | @AbhinavGirdhar | [GoodCase](https://goodcase.ai/cases/ai-8a5b6f3e36eb) | [Media](https://media.goodcase.ai/media/image/ai-8a5b6f3e36eb.jpg) | [Original](https://x.com/AbhinavGirdhar/status/1796544545594773725) | E8 |
 | AI 摄影工作室预约网站 | @thetripathi58 | [GoodCase](https://goodcase.ai/cases/ai-fef75f8c9cc8) | [Media](https://media.goodcase.ai/media/video/ai-fef75f8c9cc8.mp4) | [Original](https://x.com/thetripathi58/status/1934585075242344853) | E— |
 | AI 编程去模板化 Skill 落地页 | @arjunkshah21 | [GoodCase](https://goodcase.ai/cases/ai-skill-72791ea78cb6) | [Media](https://media.goodcase.ai/media/video/ai-skill-72791ea78cb6.mp4) | [Original](https://x.com/arjunkshah21/status/2040296305679839279) | E— |
+| 横版地下城网页游戏的森林战斗与首领战 | @akokoi1 | [GoodCase](https://goodcase.ai/cases/akokoi1-nano-banana-ai-d6df4ef7a793) | [Media](https://media.goodcase.ai/cases/4aaa0a12cbe3.mp4) | [Original](https://x.com/akokoi1/status/2130520010221355298) | E— |
 | AntiGravity + Gemini 3.1 落地页 | @viktoroddy | [GoodCase](https://goodcase.ai/cases/antigravity-gemini-3-1-5e49aad75b25) | [Media](https://media.goodcase.ai/media/video/antigravity-gemini-3-1-5e49aad75b25.mp4) | [Original](https://x.com/viktoroddy/status/2024832167164133766) | E— |
 | 为客户 AP 打造的代理机构风格网站 | @ardadoteth | [GoodCase](https://goodcase.ai/cases/ap-c081c7d3bae1) | [Media](https://media.goodcase.ai/media/image/ap-c081c7d3bae1.jpg) | [Original](https://x.com/ardadoteth/status/1991203658269090295) | E— |
 | 宠物食品电影感滚动网页 | @johannesasgeir | [GoodCase](https://goodcase.ai/cases/case-3a2858de4b42) | [Media](https://media.goodcase.ai/media/video/case-3a2858de4b42.mp4) | [Original](https://x.com/johannesasgeir/status/2076363513803784208) | E— |
@@ -332,7 +333,6 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | ChatGPT Image 个人品牌网站视觉稿 | @Preda2005 | [GoodCase](https://goodcase.ai/cases/chatgpt-image-6b1a9b28c881) | [Media](https://media.goodcase.ai/media/image/chatgpt-image-6b1a9b28c881.jpg) | [Original](https://x.com/Preda2005/status/2047034246758637618) | E— |
 | ChatGPT Image 设计转 React Native 网站 | @viktoroddy | [GoodCase](https://goodcase.ai/cases/chatgpt-image-react-native-3042b25ce192) | [Media](https://media.goodcase.ai/media/video/chatgpt-image-react-native-3042b25ce192.mp4) | [Original](https://x.com/viktoroddy/status/2059294558299766837) | E— |
 | Claude 滚动叙事网站 | @Oluwaphilemon1 | [GoodCase](https://goodcase.ai/cases/claude-426c39387ef4) | [Media](https://media.goodcase.ai/media/video/claude-426c39387ef4.mp4) | [Original](https://x.com/Oluwaphilemon1/status/2064368803006337114) | E— |
-| Claude 自动生成单页动效站 | @viktoroddy | [GoodCase](https://goodcase.ai/cases/claude-53a17a454214) | [Media](https://media.goodcase.ai/media/video/claude-53a17a454214.mp4) | [Original](https://x.com/viktoroddy/status/2040894867153338643) | E— |
 
 ## Derivation boundary
 

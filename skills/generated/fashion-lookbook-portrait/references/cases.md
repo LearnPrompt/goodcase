@@ -1,6 +1,6 @@
 # Case evidence
 
-This workflow is derived from 52 published Cases across 39 creators.
+This workflow is derived from 53 published Cases across 40 creators.
 
 ## Operating rule
 
@@ -97,7 +97,23 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 > Voice & Lip Sync
 > The woman must speak naturally in English throughout…
 
-### E4 · 皮克斯风格美妆日常动画
+### E4 · 大地香水广告：玻璃瓶、喷雾与模特
+
+- Creator: @Caromuffet
+- Evidence: [GoodCase](https://goodcase.ai/cases/caromuffet-seedance-2-5-ai-fa50c37d4ed9) · [finished media](https://media.goodcase.ai/cases/edc7e649c978.mp4) · [poster](https://media.goodcase.ai/cases/18eac6d330da.jpg) · [original source](https://x.com/Caromuffet/status/2130718861339337195)
+- Summary: Same Terre d'Hermès perfume ad prompt, two totally different commercial vibes (audio on). ·HappyWan: faster pacing, upbeat music that feels a bit too light for …
+- Prompt excerpt:
+
+> Same Terre d'Hermès perfume ad prompt, two totally different commercial vibes (audio on).
+>
+> ·HappyWan: faster pacing, upbeat music that feels a bit too light for a woody fragrance, and slight text warping in the reflection.
+> ·Seedance 2.5 Flash: genuine luxury TVC polish—moody ambient score, crisp spray foley, unhurried camera breathing, and a super clean ending transition where the brand typography blooms forward.
+>
+> Next week’s new Seedance release has set a seriously high bar for commercial video.
+>
+> #Seedance
+
+### E5 · 皮克斯风格美妆日常动画
 
 - Creator: @laviniavelle
 - Evidence: [GoodCase](https://goodcase.ai/cases/case-136ee03cbf81) · [finished media](https://media.goodcase.ai/cases/3d3f82a6b864.mp4) · [poster](https://media.goodcase.ai/cases/3718d6d34c62.jpg) · [original source](https://x.com/laviniavelle/status/2092193228803952975)
@@ -106,7 +122,7 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 
 > 3D Pixar-style animation sequence set in a luxurious, modern marble bathroom with warm ambient lighting. A young Asian female character with large expressive eyes undergoes a quick routine: 1. Wrapped in a plush white bath towel, she pulls off a matching head towel, letting her wet, dark hair drop around her shoulders. 2. Side shot as she blows dry her long black hair with a sleek pink hair dryer. Her hair flows smoothly in the breeze. 3. Close-up of fingers running through glossy silky, ultra-straight black hair with realistic sheen and movement. 4 She reaches out toward the screen smoothly transitioning from the bath towel into an elegant white silk slip dress. 5. She turns, opens the wooden bathroom door, steps out and gently closes the door behind her.
 
-### E5 · 护发精华美妆广告
+### E6 · 护发精华美妆广告
 
 - Creator: @noorlewisx
 - Evidence: [GoodCase](https://goodcase.ai/cases/case-3484642788b0) · [finished media](https://media.goodcase.ai/cases/195c4f5f9843.mp4) · [poster](https://media.goodcase.ai/cases/32562e597fd2.jpg) · [original source](https://x.com/noorlewisx/status/2092478694078251087)
@@ -115,7 +131,7 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 
 > A realistic 15-second vertical beauty advertisement video of a young East Asian woman with long dark brown hair in a bright modern bathroom with wooden walls, large window with blinds, and natural sunlight streaming in. She wears a simple beige ribbed tank top and has natural glowing makeup with soft pink lips. Start with her holding a frosted glass spray bottle with a gold pump and white label, smiling brightly at the camera while looking slightly to the side. On-screen text appears: “My Hair Refresh ✨”. She speaks enthusiastically: “If your hair looks dry and messy in the morning, try this: just a little serum makes such a difference!” She pumps a small amount of white serum onto her palm, then runs her fingers through her hair, applying the product. Text changes to “Smooth & Frizz-Free ✨”. She flips and smooths her hair, showing the transformation. Next, she runs both hands through her now shiny, smooth, silky hair while smiling and speaking: “Look how smooth and shiny my hair looks now!” Text changes to “Fresh Hair Finish ✨”. She continues flipping and tossing her hair playfully, looking happy and confident. Final text appears: “Try It ✨”. She holds the bottle up again, smiling at the camera, and says: “This is definitely staying in my morning routine.” Soft natural lighting, warm golden hour sunlight, high-quality realistic skin texture, cinematic beauty commercial style, smooth camera movements, vertical 9:16 format, 15 seconds duration.
 
-### E6 · 沙漠秀场金属礼服时尚广告
+### E7 · 沙漠秀场金属礼服时尚广告
 
 - Creator: @noorwithwifi
 - Evidence: [GoodCase](https://goodcase.ai/cases/case-65e546a006dc) · [finished media](https://media.goodcase.ai/cases/79e8be8efcca.webm) · [poster](https://media.goodcase.ai/cases/f22e97706ea8.jpg) · [original source](https://x.com/noorwithwifi/status/2082897758084907132)
@@ -124,7 +140,7 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 
 > 12s cinematic luxury fashion ad, 4K, 24fps, ultra-photorealistic. A high-fashion model in a flowing iridescent metallic gown walks along a minimalist desert runway at golden hour. Cinematic aerial, tracking, orbit, close-up, and hero shots with realistic cloth physics, flowing fabric, shimmering reflections, soft wind, golden sun flare, HDR lighting, Vogue-style editorial, seamless continuity, consistent face/outfit, no flicker, no warping, no extra limbs, fade to black.
 
-### E7 · 可口可乐时尚转场广告
+### E8 · 可口可乐时尚转场广告
 
 - Creator: @johnAGI168
 - Evidence: [GoodCase](https://goodcase.ai/cases/case-887d0484c2ce) · [finished media](https://media.goodcase.ai/media/video/case-887d0484c2ce.mp4) · [poster](https://media.goodcase.ai/media/poster/case-887d0484c2ce.jpg) · [original source](https://x.com/johnAGI168/status/2079810430252331482)
@@ -167,15 +183,6 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 > 画面定格，不淡出。
 > 音效：最后一记重音+气泡嘶声收尾。
 
-### E8 · 韩式护肤美妆广告
-
-- Creator: @Zyrellix
-- Evidence: [GoodCase](https://goodcase.ai/cases/case-afb550ec50e4) · [finished media](https://media.goodcase.ai/cases/550b67a5b50f.mp4) · [poster](https://media.goodcase.ai/cases/2317fd658afd.jpg) · [original source](https://x.com/Zyrellix/status/2093551801899598017)
-- Summary: 极简奢华的广告美学，呈现如玻璃般透亮的肌肤与微距特写镜头。
-- Prompt excerpt:
-
-> Extreme macro close-up shot of an East Asian woman's eye with dewy skin, dramatic natural sunlight casting sharp shadows across her face. Direct cut to a low-angle medium shot outdoors under a bright blue sky, the woman standing between flowing, semi-translucent white fabric curtains, extending a minimalist beige Korean sunscreen tube directly toward the camera lens. Cut to an ultra-close macro shot of her applying a smooth swipe of white cream to her cheekbone. Soft organic motion, sheer white drapes billowing in a gentle breeze, artistic window shadows playing on her radiant, glass-like skin. Minimalist Korean skincare commercial aesthetic, hyper-detailed skin texture, elegant, serene, luxury studio lighting, high-contrast natural light, cinematic warm color grade, 8k resolution, photorealistic, 24fps.
-
 ## Evidence index
 
 | Case | Creator | GoodCase evidence | Finished media | Original source | Card |
@@ -183,11 +190,12 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | 东京街头粉色手袋时尚大片 | @AIwithNatalia | [GoodCase](https://goodcase.ai/cases/aiwithnatalia-seedance-ai-12c56e79550f) | [Media](https://media.goodcase.ai/media/video/aiwithnatalia-seedance-ai-12c56e79550f.mp4) | [Original](https://x.com/AIwithNatalia/status/2094277759547875413) | E1 |
 | 奢华美妆护肤 ASMR | @sebatheepan | [GoodCase](https://goodcase.ai/cases/asmr-eb8937adce5b) | [Media](https://media.goodcase.ai/media/video/asmr-eb8937adce5b.mp4) | [Original](https://x.com/sebatheepan/status/2080999511195828239) | E2 |
 | MiniMax H3 参考图驱动的产品时尚短片 | @CaliraVal | [GoodCase](https://goodcase.ai/cases/caliraval-minimax-h3-ai-ccf8d06fad6f) | [Media](https://media.goodcase.ai/media/video/caliraval-minimax-h3-ai-ccf8d06fad6f.mp4) | [Original](https://x.com/CaliraVal/status/2089221706435248245) | E3 |
-| 皮克斯风格美妆日常动画 | @laviniavelle | [GoodCase](https://goodcase.ai/cases/case-136ee03cbf81) | [Media](https://media.goodcase.ai/cases/3d3f82a6b864.mp4) | [Original](https://x.com/laviniavelle/status/2092193228803952975) | E4 |
-| 护发精华美妆广告 | @noorlewisx | [GoodCase](https://goodcase.ai/cases/case-3484642788b0) | [Media](https://media.goodcase.ai/cases/195c4f5f9843.mp4) | [Original](https://x.com/noorlewisx/status/2092478694078251087) | E5 |
-| 沙漠秀场金属礼服时尚广告 | @noorwithwifi | [GoodCase](https://goodcase.ai/cases/case-65e546a006dc) | [Media](https://media.goodcase.ai/cases/79e8be8efcca.webm) | [Original](https://x.com/noorwithwifi/status/2082897758084907132) | E6 |
-| 可口可乐时尚转场广告 | @johnAGI168 | [GoodCase](https://goodcase.ai/cases/case-887d0484c2ce) | [Media](https://media.goodcase.ai/media/video/case-887d0484c2ce.mp4) | [Original](https://x.com/johnAGI168/status/2079810430252331482) | E7 |
-| 韩式护肤美妆广告 | @Zyrellix | [GoodCase](https://goodcase.ai/cases/case-afb550ec50e4) | [Media](https://media.goodcase.ai/cases/550b67a5b50f.mp4) | [Original](https://x.com/Zyrellix/status/2093551801899598017) | E8 |
+| 大地香水广告：玻璃瓶、喷雾与模特 | @Caromuffet | [GoodCase](https://goodcase.ai/cases/caromuffet-seedance-2-5-ai-fa50c37d4ed9) | [Media](https://media.goodcase.ai/cases/edc7e649c978.mp4) | [Original](https://x.com/Caromuffet/status/2130718861339337195) | E4 |
+| 皮克斯风格美妆日常动画 | @laviniavelle | [GoodCase](https://goodcase.ai/cases/case-136ee03cbf81) | [Media](https://media.goodcase.ai/cases/3d3f82a6b864.mp4) | [Original](https://x.com/laviniavelle/status/2092193228803952975) | E5 |
+| 护发精华美妆广告 | @noorlewisx | [GoodCase](https://goodcase.ai/cases/case-3484642788b0) | [Media](https://media.goodcase.ai/cases/195c4f5f9843.mp4) | [Original](https://x.com/noorlewisx/status/2092478694078251087) | E6 |
+| 沙漠秀场金属礼服时尚广告 | @noorwithwifi | [GoodCase](https://goodcase.ai/cases/case-65e546a006dc) | [Media](https://media.goodcase.ai/cases/79e8be8efcca.webm) | [Original](https://x.com/noorwithwifi/status/2082897758084907132) | E7 |
+| 可口可乐时尚转场广告 | @johnAGI168 | [GoodCase](https://goodcase.ai/cases/case-887d0484c2ce) | [Media](https://media.goodcase.ai/media/video/case-887d0484c2ce.mp4) | [Original](https://x.com/johnAGI168/status/2079810430252331482) | E8 |
+| 韩式护肤美妆广告 | @Zyrellix | [GoodCase](https://goodcase.ai/cases/case-afb550ec50e4) | [Media](https://media.goodcase.ai/cases/550b67a5b50f.mp4) | [Original](https://x.com/Zyrellix/status/2093551801899598017) | E— |
 | 高端口红美妆广告 | @AIwithSynthia | [GoodCase](https://goodcase.ai/cases/case-b723c4e1858e) | [Media](https://media.goodcase.ai/media/video/case-b723c4e1858e.mp4) | [Original](https://x.com/AIwithSynthia/status/2077621815598592445) | E— |
 | 云端漂浮的时尚女性 | @laviniavelle | [GoodCase](https://goodcase.ai/cases/case-c108c64a3bc7) | [Media](https://media.goodcase.ai/cases/bdf4403787f8.mp4) | [Original](https://x.com/laviniavelle/status/2091812173391790374) | E— |
 | 奢华沙龙美妆变身 | @KrevixAi | [GoodCase](https://goodcase.ai/cases/case-d087761bf321) | [Media](https://media.goodcase.ai/media/video/case-d087761bf321.mp4) | [Original](https://x.com/KrevixAi/status/2080960631180570913) | E— |
@@ -199,7 +207,6 @@ Choose one evidence card below as the anchor before drafting. Inspect its finish
 | 闪光影棚中的十式时尚定格 | @ZaraIrahh | [GoodCase](https://goodcase.ai/cases/kling-create-a-15-second-high-fashion-editorial-film-starring-the-adult-character-in-22356345b7aa) | [Media](https://media.goodcase.ai/cases/b5161fc69abf.mp4) | [Original](https://x.com/ZaraIrahh/status/2097615157421867206) | E— |
 | 红衣女子餐厅泼面报复傲慢西装男 | @Elvorya | [GoodCase](https://goodcase.ai/cases/kling-create-an-ultra-realistic-30-second-live-action-korean-revenge-comedy-scene-ins-ab78e232e9bf) | [Media](https://media.goodcase.ai/cases/6a1ba2071193.mp4) | [Original](https://x.com/Elvorya/status/2125462047274193084) | E— |
 | 像素衣橱里的秋日森林系换装 | @MissDelulu9 | [GoodCase](https://goodcase.ai/cases/missdelulu9-seedance-ai-82f2bf793076) | [Media](https://media.goodcase.ai/media/video/missdelulu9-seedance-ai-82f2bf793076.mp4) | [Original](https://x.com/MissDelulu9/status/2094272120289415188) | E— |
-| 车展现场的真实质感时尚人像 | @leaf_sanren | [GoodCase](https://goodcase.ai/cases/muse-15-9-16-4k-30fps-c1df00e07242) | [Media](https://media.goodcase.ai/cases/eeda125d54c8.mp4) | [Original](https://x.com/leaf_sanren/status/2105645639703183753) | E— |
 
 ## Derivation boundary
 

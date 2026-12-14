@@ -3,28 +3,19 @@
     "slug": "3d-cartoon-character-short",
     "kind": "shared",
     "category": "video",
-    "caseCount": 32,
-    "creatorCount": 20,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "8c840c3c5f5c594d39fd1212c803de5424579d650026b46b1b8c6eafc396b4fa"
-  },
-  {
-    "slug": "3d-cartoon-character-short-by-18gc2qf",
-    "kind": "creator_method",
-    "category": "video",
-    "caseCount": 8,
-    "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "2fac300666595e6bddff08bda9bcf8f9e09e347901db50ed270118bd4c69474c"
+    "caseCount": 34,
+    "creatorCount": 22,
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "331ceb7fc4c0e68381423b423e4c78082b7d89f3db5f73fcb4e8e923af05afb9"
   },
   {
     "slug": "action-continuity-choreography",
     "kind": "shared",
     "category": "video",
-    "caseCount": 114,
-    "creatorCount": 70,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "4154eb381d1b20cdcc47c8b818dc827dc4d6acdc306279adb5861587245c46a3"
+    "caseCount": 117,
+    "creatorCount": 72,
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "38b2cda5cc2a5324670171d6f785ab7d7b64c185ca739ddb77cd56a18c9af8a6"
   },
   {
     "slug": "action-continuity-choreography-by-15zo1bq",
@@ -32,8 +23,8 @@
     "category": "video",
     "caseCount": 5,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "55159724c83e36ab3c568ce032f8c40e500c7ccfadf51f8c44346a4a930378eb"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "91c04dc33f4614f7c9a1be576633fb2c70e293be1c53503fc28f03cafa3f75dc"
   },
   {
     "slug": "action-continuity-choreography-by-18paelt",
@@ -41,8 +32,17 @@
     "category": "video",
     "caseCount": 7,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "a175693ddf55965a0faabb8acb2d0eac274fac9043ca4ef8243b2e302daf8aaf"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "17baf6455115b253d40dfc18dc92ac75303cf203985162969b4512606a65dcf4"
+  },
+  {
+    "slug": "action-continuity-choreography-by-19ha59k",
+    "kind": "creator_method",
+    "category": "video",
+    "caseCount": 3,
+    "creatorCount": 1,
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "c040c4626f13bf9ac1b89a5a88d36f2cce5fb9073bd86315fcbeaff599423e6e"
   },
   {
     "slug": "action-continuity-choreography-by-1ktgmlf",
@@ -50,8 +50,8 @@
     "category": "video",
     "caseCount": 5,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "de0c13b3e6149892c8d7d0a38a3cc9aba6ff0549a04913be9244740032c8ac62"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "a84009fb5f81f9849e210f780dbdc27f7d390de4a31ced11f17298e1874cfc8b"
   },
   {
     "slug": "action-continuity-choreography-by-1lcb8j2",
@@ -59,8 +59,8 @@
     "category": "video",
     "caseCount": 3,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "0d955233bb67e46ad49a0ef0ead05ee29cf8f8c8a920b9dda8ac64d433bc1f18"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "ce121bdebe6fd8fe0fb86c1212d02eb003771eb5d16c686d6dd31fd0c3d6b2e8"
   },
   {
     "slug": "action-continuity-choreography-by-1picsey",
@@ -68,8 +68,8 @@
     "category": "video",
     "caseCount": 5,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "c454aa38b6b9f66998283f8758482196f6fa9c47da534a96af21b3225ea46f41"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "0a80af7a118ef37415912989478c772ac0c06410331e058b42afa7fc4b05bcb6"
   },
   {
     "slug": "action-continuity-choreography-by-1wr1qau",
@@ -77,8 +77,8 @@
     "category": "video",
     "caseCount": 5,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "902ddaff9daba09573d978669ffa293a82ea22275087d14cf3313abd46693751"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "5c77cdfbbc7818bf992be9baa90aed4824685bb0db8bd5cc6b86a78bbe937655"
   },
   {
     "slug": "action-continuity-choreography-by-cle9yv",
@@ -86,8 +86,8 @@
     "category": "video",
     "caseCount": 7,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "2a6baf803f4d1a11c5970550c550204c13b47727712f73beef22f5bb1439c86b"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "fe067389c52edbc85170cb11ef2cf3934371fc153838822e2c4a1578ece103cb"
   },
   {
     "slug": "action-continuity-choreography-by-d5g808",
@@ -95,8 +95,8 @@
     "category": "video",
     "caseCount": 4,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "7eaf8e46e9d8b4968c2b8b517c9755ce1c831829cd71a0847e7493ecfcfa7127"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "32b568aa092fd1c9978793a54fb519fe0d2a6a88e637b15c87c67999420377ba"
   },
   {
     "slug": "action-continuity-choreography-by-wat8s8",
@@ -104,17 +104,17 @@
     "category": "video",
     "caseCount": 3,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "6db4fd06fc2406dc88718e93186bfb6d1423ca8e1ebeaa54a1b4049e3d0f899f"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "d12b10175d2e5fbce9f89246ef07a9ae866f1f6061e921e05263d0b59aa43bbc"
   },
   {
     "slug": "animation-style-consistency",
     "kind": "shared",
     "category": "video",
-    "caseCount": 63,
-    "creatorCount": 50,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "e058b9865fd3e0fe05d26049b23c560b70c8af9afc5366867a28dddf0b5b8465"
+    "caseCount": 66,
+    "creatorCount": 53,
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "6ddf530addf9b7c2d0db71564d0d5676039961d41d357ae568de0832c61bfd88"
   },
   {
     "slug": "animation-style-consistency-by-1diwzmp",
@@ -122,8 +122,8 @@
     "category": "video",
     "caseCount": 3,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "e3381329cd76078d17c1bd582a14793f1840f123bc6be6bd50a638e3419d2e62"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "26eb41db28ae8e323a56009c8b662c7b4593d0c5f1bd7ef70bcf984caa1b698c"
   },
   {
     "slug": "animation-style-consistency-by-1lqimyw",
@@ -131,8 +131,8 @@
     "category": "video",
     "caseCount": 3,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "06d03622b340b259923c3e27a1cb939f3fdb5a3b7a375f592314bc673b2ba2d4"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "3707beb6aae0204e4130dadabd017fea144f68a76649cce6a24d2bfe6bd30b88"
   },
   {
     "slug": "character-style-consistency",
@@ -140,8 +140,8 @@
     "category": "image",
     "caseCount": 53,
     "creatorCount": 41,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "80b5b78cb77f65d766bf33c4d2bd93d465d09ea7c8c4197d1357a12295342c28"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "c0634ab89dd4e5a40ff1cf643231be2f6636b850c68eb38b686dd633cbb07761"
   },
   {
     "slug": "character-style-consistency-by-184a8pu",
@@ -149,8 +149,8 @@
     "category": "image",
     "caseCount": 4,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "a3bd1106b68dbb2aa42775af15a506fd4a46ce0be417273d75a6027e10a2ba21"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "5f04a81ad0c8dd644546f00bba8a2ce841d732db86ade71ace9acfdf5a02bcab"
   },
   {
     "slug": "character-style-consistency-by-1enbgh4",
@@ -158,8 +158,8 @@
     "category": "image",
     "caseCount": 4,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "75b5a5af0813310081171729116998d99eccb5fa887aa003bae6569e355bdd16"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "24f1070e0cea2dfb6e1c9e1ebde19f53d73f05b9df1b537a71b8228e7e7aba24"
   },
   {
     "slug": "cinematic-drama-scene",
@@ -167,8 +167,8 @@
     "category": "video",
     "caseCount": 19,
     "creatorCount": 17,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "84adcc1f4ba5f050288ae6edc9b350341748495e266400f6ce722d6a60fbdfef"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "c8083ca31be210e8ba36f570ebfefff9954b36a2690f45dbcbaf3fb5279e2f3c"
   },
   {
     "slug": "cinematic-film-still",
@@ -176,8 +176,8 @@
     "category": "image",
     "caseCount": 36,
     "creatorCount": 5,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "1f5d41dfa71f03f92606c39b3b08872e5423aea7e3425614fdb56fde709c9c18"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "bc227034fca0487d89671a63233774cc4b11482f61cff3e0eea6f25aa2945e0c"
   },
   {
     "slug": "cinematic-film-still-by-1l42ctj",
@@ -185,17 +185,17 @@
     "category": "image",
     "caseCount": 32,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "a13ab80ca726a359c99b920528a7194b30e59b547281365ab4b14452b50aba18"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "da7fddbb02d8620eb574a7d744b9d9563cb95b3007ffd60df7b2ff54e5179d97"
   },
   {
     "slug": "code-rendered-explainer-video",
     "kind": "shared",
     "category": "video",
-    "caseCount": 7,
-    "creatorCount": 7,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "7da10bd22cc612a83eb41e3a365cc12218bfe0cd7e4e33289d7ec38e024af0b2"
+    "caseCount": 8,
+    "creatorCount": 8,
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "38e39ca632890ead9498a3faef9bfb9bb9f896eaedff9b7c67130bf3a2af3753"
   },
   {
     "slug": "editorial-portrait-composition",
@@ -203,8 +203,8 @@
     "category": "image",
     "caseCount": 136,
     "creatorCount": 84,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "ad29511c3c6d16d499bc5457f3d4e000a2619ef96e65688c28b328334b81788c"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "fb17e526cf6feeebdd39f9d32ac1fb4299fa904cbaa5aadea7c3093400f6d6b4"
   },
   {
     "slug": "editorial-portrait-composition-by-18rgozu",
@@ -212,8 +212,8 @@
     "category": "image",
     "caseCount": 3,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "0ae9b99242490da54bc91d1770c975069b95ff85e7dbf27a1e5d6a88ab88747f"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "22dfb3c79a714a738f104efb2371275c43e62f85132887b4c066d6beacb6a52f"
   },
   {
     "slug": "editorial-portrait-composition-by-1d7019i",
@@ -221,8 +221,8 @@
     "category": "image",
     "caseCount": 4,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "768016ef453b47327eaa9ef13026785adcb5794878974ef20655383cf7b87105"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "ba42f9b27906f639425dac923c356eb3d60d75fc1e55675a0e8a00b7d5410989"
   },
   {
     "slug": "editorial-portrait-composition-by-1enbgh4",
@@ -230,8 +230,8 @@
     "category": "image",
     "caseCount": 4,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "95d7423fabe8cd0cc79d5b0d3f6381fec02c8d55f5125ccf5aa5d58ed76273e6"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "d142e139f10825f5d92529d1b18d241815097f1cecc099f971adfa2ffbd4e26a"
   },
   {
     "slug": "editorial-portrait-composition-by-1f0mjj8",
@@ -239,8 +239,8 @@
     "category": "image",
     "caseCount": 4,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "2881a9ce97b5c5c8274db61cbfa8e599de88481c787937422d8f1a157f06e370"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "84f79db734694d5b62f81aad89da9a8382a77d12d9933def660e8cc883f4c8d2"
   },
   {
     "slug": "editorial-portrait-composition-by-1i2thyv",
@@ -248,8 +248,8 @@
     "category": "image",
     "caseCount": 4,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "fc31920a401230040ce23d34adbe57477894a7ea152c64c7018a7d4832ed3229"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "a6eaf87d4e366c69b849b44ffb2b1e524e43b64687aab01cf36d658c73f1880a"
   },
   {
     "slug": "editorial-portrait-composition-by-1l42ctj",
@@ -257,8 +257,8 @@
     "category": "image",
     "caseCount": 7,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "61ef46fbd099c3a2f5adeaff64b3343b8a80bcd5aef93e4d3a329b40e34630dc"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "99566cde7161a6ed588e6ab5e72670c3bc804d93727499115710a22f7f18ef7d"
   },
   {
     "slug": "editorial-portrait-composition-by-b253ag",
@@ -266,8 +266,8 @@
     "category": "image",
     "caseCount": 4,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "743f5cd9cb9f004df0401784d34b91c424e25b74af38bc22627aec30cf1c8e73"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "9b9454ffb305bce564e422d854ea8433cacced8bbd35171bb0f0352a1d1ca511"
   },
   {
     "slug": "editorial-portrait-composition-by-e2fac1",
@@ -275,8 +275,8 @@
     "category": "image",
     "caseCount": 3,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "7a8c3e99020feb018d91d789c5375ed970ddb9964cae3b4264f372926a735562"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "090a834082fc1d295938d4685a0b9af92abb65ceb42a99afc8fd51ee30335aee"
   },
   {
     "slug": "editorial-portrait-composition-by-eqr21d",
@@ -284,8 +284,8 @@
     "category": "image",
     "caseCount": 3,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "7552f4d575e4f850b1ffba9c35ff2a594c90e5f525c4844182315150ef8d030c"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "0c4b38b58ebf141ed5683d5611ac2d7ec4272f24756102650058376fb99ed914"
   },
   {
     "slug": "editorial-portrait-composition-by-ho49dm",
@@ -293,8 +293,8 @@
     "category": "image",
     "caseCount": 4,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "91cd95a38eb4ce6768657d4a1cdc736298eaed7df96f8be119b8a52aee2d3628"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "e4093cf8ed2a7e67ce560e60ffa3d326b153d17549cdf8f32bf438b0deba954d"
   },
   {
     "slug": "editorial-portrait-composition-by-lkx47p",
@@ -302,8 +302,8 @@
     "category": "image",
     "caseCount": 3,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "e24c3fc9000477d0e83d0ef94f6bcbc727064ce77674aed18b2c999b589c32e1"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "ecde79119f2d701e179a5115ff6be42cb96f65a1a95f127668527e3174c70763"
   },
   {
     "slug": "editorial-portrait-composition-by-s8wxu9",
@@ -311,17 +311,17 @@
     "category": "image",
     "caseCount": 3,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "ac5e2ef977a4d3d188ed94ea7459ae096c55f9298b1140d6caae24208ec4965c"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "002dd19e6445964aa10c2a3d1b4f40797d8407f1f02201387dc37e681321029e"
   },
   {
     "slug": "epic-fantasy-scifi-spectacle",
     "kind": "shared",
     "category": "video",
-    "caseCount": 123,
-    "creatorCount": 84,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "09f15b263883d4a77faa0f4202e869b9e93caf0bac26eea37d9537b009d67aed"
+    "caseCount": 125,
+    "creatorCount": 85,
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "bbe61464f41d0e0115322bf6314760fe1f1fd7f5540d09a08d43bc3ca02005e0"
   },
   {
     "slug": "epic-fantasy-scifi-spectacle-by-18paelt",
@@ -329,8 +329,8 @@
     "category": "video",
     "caseCount": 4,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "b93458b53a6306251c379df4a7157897a507e00d7d4f90b684ca059fc0e66b18"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "852b201ca1d419aa34b5405489ddd57f9ac717e75504e64b4e8f245df3c2a92c"
   },
   {
     "slug": "epic-fantasy-scifi-spectacle-by-1g5goov",
@@ -338,8 +338,8 @@
     "category": "video",
     "caseCount": 3,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "77eda1732f327e44758ede80605fbc458601369955f3ac65b5708d182eda2502"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "f24d8ba6fd80983aa93a8c627b8bf61c87b935a88557c089f3e5c036a136d2f1"
   },
   {
     "slug": "epic-fantasy-scifi-spectacle-by-1napzjr",
@@ -347,8 +347,8 @@
     "category": "video",
     "caseCount": 5,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "47a16ce0423a6a18b50a5f47e2a205e9a87437c3224c8493068b510850686bf6"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "73e030e244c955cb75711889db68db330c7927e0864213fd5b06ea2c4788888d"
   },
   {
     "slug": "epic-fantasy-scifi-spectacle-by-1picsey",
@@ -356,8 +356,8 @@
     "category": "video",
     "caseCount": 3,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "fad31153a4a24b0737dfbfe1b08c6c5fa974cc8e5625a377efdca0f5eea9b7a8"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "1e980fdc4817ecf26193798f7f609f55b96833488dfc173503f766e02eaf4047"
   },
   {
     "slug": "epic-fantasy-scifi-spectacle-by-1r2e570",
@@ -365,8 +365,8 @@
     "category": "video",
     "caseCount": 6,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "e2cf53da9ca5c042b8576d07526234b6a7544a13f89ef94f9153ec2a4d344352"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "b27d4c8f2b04d82b7e5d3bd1f831c9b1a1ab9c5d39599393f0ff8b617572bf61"
   },
   {
     "slug": "epic-fantasy-scifi-spectacle-by-1sduwzc",
@@ -374,8 +374,8 @@
     "category": "video",
     "caseCount": 3,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "9fa89aac0a58fa3486b8b8273c8c5d561669cd63a49b1f2e57f593a3f8601f4c"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "1eb74231dc9dc83040f303107a1e25c84d58aff054d70082cdf37ebcc7003024"
   },
   {
     "slug": "epic-fantasy-scifi-spectacle-by-6moylp",
@@ -383,8 +383,8 @@
     "category": "video",
     "caseCount": 3,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "af3c892abcdea50b67a6f9d455018d639b914fc08901bc4084a53505412c8eeb"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "d91c8d2706c84ea59099f885dd8d6d7cc60e939831c3c4d2106905824818b6e8"
   },
   {
     "slug": "epic-fantasy-scifi-spectacle-by-cle9yv",
@@ -392,8 +392,8 @@
     "category": "video",
     "caseCount": 3,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "d8aa966d0a95ddfa9b7286dacedd2e1684d9360cb741657e16f2033ef503f8c7"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "e38defa61b3523841123d490b7acc08e96f427ce55b5f3cba65ef8b20dbcbb78"
   },
   {
     "slug": "epic-fantasy-scifi-spectacle-by-ha1tt9",
@@ -401,8 +401,8 @@
     "category": "video",
     "caseCount": 3,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "183a6ff6f886590db92720f8da1cb40d963052f614a38dcee3bff2bfd916d334"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "fdeffe4e2e74bcdf076121bcec67c0c2e2be3bd31f7dec185ec9b803a9bd59e2"
   },
   {
     "slug": "epic-fantasy-scifi-spectacle-by-uaxh44",
@@ -410,17 +410,17 @@
     "category": "video",
     "caseCount": 3,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "06f12421962ce3828cfbcf46b58bb1dea483af14d741d0c3dd0b5a34fa52662c"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "8e16cea7a59e7708d52dbbe014c01801f28285dc792af92acff2801f67ba740c"
   },
   {
     "slug": "fashion-lookbook-portrait",
     "kind": "shared",
     "category": "video",
-    "caseCount": 52,
-    "creatorCount": 39,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "68a065b26f80a7596df1c9e9ba03f1639af0f3913a5350f1d94d7e30a7719e34"
+    "caseCount": 53,
+    "creatorCount": 40,
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "b896d3c41608935710c52a9daa69f62efead5b153ef43f0288f9c4114041ee2a"
   },
   {
     "slug": "fashion-lookbook-portrait-by-1rotam5",
@@ -428,8 +428,8 @@
     "category": "video",
     "caseCount": 3,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "6104698a50e64387832827ddf8f150b366600a59a66ccaa7169165e542bf14fc"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "dc8b95a3cf4b22fb367d48d328a57d827c8ed48e2386f56b90270b570a3c0988"
   },
   {
     "slug": "food-asmr",
@@ -437,8 +437,8 @@
     "category": "video",
     "caseCount": 38,
     "creatorCount": 29,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "0d09e0360690bc7afdb3862c0d9ceac5c741d485828285391c2b3386ac190428"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "61d64343d32611f7df6eab90fb69014851e13af6b1d485e9787acbd40b925608"
   },
   {
     "slug": "game-ui-livestream",
@@ -446,8 +446,8 @@
     "category": "video",
     "caseCount": 10,
     "creatorCount": 9,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "924f8625aa01ea0de88fa39ed9664f4067cd2800f800a5d7a7b2aea139eb4258"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "9415a039243cdb04449d484d97bb6e12f4e58c7bb92789c30a107512fcc12961"
   },
   {
     "slug": "horror-suspense-short",
@@ -455,8 +455,8 @@
     "category": "video",
     "caseCount": 47,
     "creatorCount": 25,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "758705c7da86d81a59d60d7d15ec1466e6952877b14561d7451f1bf8b8a6bcf2"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "d58b37f5484ce5484a5d3447d284f14a445ce620938f2aa9a78d6c6823625733"
   },
   {
     "slug": "horror-suspense-short-by-1jqwyww",
@@ -464,8 +464,8 @@
     "category": "video",
     "caseCount": 8,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "d7ec401b07fbe8c9c170b40c383f36c3a379f3de800e6c416894a6aea3e62ca0"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "8488cf67a2c67b4770e97dc2215efaa8d1ce839c683ef6b0e1c591b8aa9bdcf9"
   },
   {
     "slug": "horror-suspense-short-by-1ktgmlf",
@@ -473,8 +473,8 @@
     "category": "video",
     "caseCount": 8,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "9e18d14d86f8084de796f151c4d67631223c2e62e2b114920e26ac58b2723913"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "d49d7a4a815e0fab82bde01f4a006b1faf9ae827a55c3c24228545c6c4464100"
   },
   {
     "slug": "horror-suspense-short-by-43hd7f",
@@ -482,8 +482,8 @@
     "category": "video",
     "caseCount": 5,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "e59723445e60957bc519cdc6393645ab660c5d8988bfb32036523cd231d58242"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "a1c6de58535ebb4d483f28b4ba82f2ceba151267f66a875e1a3d6e50fc3f05af"
   },
   {
     "slug": "interactive-tool-simulation",
@@ -491,17 +491,17 @@
     "category": "web",
     "caseCount": 7,
     "creatorCount": 7,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "b799f966371e9284fc6d03842b73c28a227b202baf20ea3427eb776bc4dfb326"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "7da94c79e68302034d944a7bf8c9afd59ca91a40d2b086f949cc75c0c1c1ee6e"
   },
   {
     "slug": "landing-page-information-structure",
     "kind": "shared",
     "category": "web",
-    "caseCount": 65,
-    "creatorCount": 45,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "3c103a4064d00bee3de8f1a566940cd1bd3d8eddea13676ae7a811e8ced0e68d"
+    "caseCount": 66,
+    "creatorCount": 46,
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "21810e5ce77c503b458a6d694df5f5e6cdb2d48421d0b3d984c9e8004bf44519"
   },
   {
     "slug": "landing-page-information-structure-by-197q59i",
@@ -509,17 +509,17 @@
     "category": "web",
     "caseCount": 11,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "974769c505fb46dad17d0c649921be7b400b4834d10e87c297947a79751d16c3"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "2ff2d6c87259b159f042899f5d319e702673185cd4970f7aa528340f2120b463"
   },
   {
     "slug": "pets-and-animals-lead",
     "kind": "shared",
     "category": "video",
-    "caseCount": 72,
-    "creatorCount": 38,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "35f5387f786e7eb49d2ecbfc6608d5000c58e46d458a350e46398bb2bed4e279"
+    "caseCount": 74,
+    "creatorCount": 40,
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "726f51b683bd1c775a3129c32d68a1809e747acee8c3a4cce9bde3f14419dd42"
   },
   {
     "slug": "pets-and-animals-lead-by-18gc2qf",
@@ -527,8 +527,8 @@
     "category": "video",
     "caseCount": 16,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "948113268e067104be16ba6e414919c7b885f78b7ef32c6d434ea5521c0bca4d"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "4159cdfbdc9e392ea2b875642532c23eabcda1aa48f142396ede9b6b13bee503"
   },
   {
     "slug": "pets-and-animals-lead-by-1tmw5t",
@@ -536,8 +536,8 @@
     "category": "video",
     "caseCount": 3,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "ae7341a853c4a1a18a15c45624aba527e9be703c4fa161cd90256d2905f5b559"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "953e31d09bd2aee55905213c00a45ecf5a03b00e83a3efc42998807814a34ebc"
   },
   {
     "slug": "photo-reinterpretation-diptych",
@@ -545,8 +545,8 @@
     "category": "image",
     "caseCount": 14,
     "creatorCount": 10,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "7949095e6475360be044ff5f63d9fe7a133ee20f59de9a09554d0f8b830373f4"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "78cf0dcef92def77e4161aa761a9e8b954f67f28f1df015ae20f26f2c16d6ca7"
   },
   {
     "slug": "photo-reinterpretation-diptych-by-1ukcvvc",
@@ -554,8 +554,8 @@
     "category": "image",
     "caseCount": 4,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "f33505b110c644213529348be96a6a480d69a27fbd0b0b3ecb13eb77616e273b"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "16f1c6458058e0443dc2fd6ea656393e548ef7b04e1c23620287c00582650632"
   },
   {
     "slug": "portfolio-story-architecture",
@@ -563,8 +563,8 @@
     "category": "web",
     "caseCount": 31,
     "creatorCount": 14,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "62b6c27902fdf64994d30f95a975f3552c041bd73b05ef8b74dc8d63c512c960"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "19c6a06b1995a7e3b3c4691171e93bb48e0dbcc4ce09e29b933b75a3a4a08665"
   },
   {
     "slug": "portfolio-story-architecture-by-13qd91c",
@@ -572,8 +572,8 @@
     "category": "web",
     "caseCount": 5,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "55fc8f8337b8be6e944083dea07131d0aaf70c96def4175242357ebe0aed55b6"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "da755c85d70f1939406921bcb677cc414382eddd9d753ff194b36bb34fd394f9"
   },
   {
     "slug": "portfolio-story-architecture-by-1srj4fh",
@@ -581,8 +581,8 @@
     "category": "web",
     "caseCount": 14,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "66f55683060897d7a5898a3f1d28dee2cfe7e3080aa822e533d6ae49a581e4d1"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "1922a09820003289dbd6dabda6bddf4ca1f95090a1a57a7e15b68f35b7d30df8"
   },
   {
     "slug": "poster-information-hierarchy",
@@ -590,8 +590,8 @@
     "category": "image",
     "caseCount": 93,
     "creatorCount": 44,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "92802c9795b39e439f4d40df723dfd419047f9a131c12ed026a9d40aab4bb9c9"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "06bbe6ef06ffe4da8f939d1664433acf4b77a6a8ac154fd7ea414bb088a10247"
   },
   {
     "slug": "poster-information-hierarchy-by-1e0klp2",
@@ -599,8 +599,8 @@
     "category": "image",
     "caseCount": 4,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "04dc216e85d784111f4f33e3af818fb59d8051ca39505993fc8ca7f47a767aad"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "35cc72a4157d93586c221984f7baad87944da6af8bd9df9384bcb40e0c991d52"
   },
   {
     "slug": "poster-information-hierarchy-by-1feqfhp",
@@ -608,8 +608,8 @@
     "category": "image",
     "caseCount": 18,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "bc40b6d0d96258e98c2910438c33a1cb5d1bdd579aeac53d69fb4ff2c00ea8e3"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "8fc3e50d2601255045c764c0fd0a78382a4c8412f4ebdb84bf1e48fd088c9f3d"
   },
   {
     "slug": "poster-information-hierarchy-by-1i2thyv",
@@ -617,8 +617,8 @@
     "category": "image",
     "caseCount": 6,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "f8cd88595c910b9670d88e197b14644606e94871bbcee6b1f636eef803689d82"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "266aef4b3f010ed262037894f48d9b38bddb839200c1118a13ecccb72ad7dbad"
   },
   {
     "slug": "poster-information-hierarchy-by-1ukcvvc",
@@ -626,8 +626,8 @@
     "category": "image",
     "caseCount": 3,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "2867a8990b0411262423a3855efeae863becd99aeda5b4f1c5a005b1cb9a7e16"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "b2a963cc2a2895685998f38b1956744ac90e12fda39dedf8c1311ce95cc6377d"
   },
   {
     "slug": "poster-information-hierarchy-by-39yfs0",
@@ -635,8 +635,8 @@
     "category": "image",
     "caseCount": 3,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "ccb74366e5bcc39ce96abc039fe8ba8929c61d4faf717105e0f28587856485e3"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "03eaa4b11f8bf8bc7997d3fdee0236a3192c5632c6a1456936d868e4f26960df"
   },
   {
     "slug": "poster-information-hierarchy-by-62wyko",
@@ -644,8 +644,8 @@
     "category": "image",
     "caseCount": 3,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "16b5b153326a10d4d02d83ced7dbcaf448ba07af27a4a145c1f70c158580c8bf"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "450ad046eca4f58f4651c2404308c3f70dc47b99192d0bfefd982180cbc97be4"
   },
   {
     "slug": "poster-information-hierarchy-by-iq5ssb",
@@ -653,8 +653,8 @@
     "category": "image",
     "caseCount": 3,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "6f13dbdd80ec9361a368f8b6d38dc42b47e9879e5011a4144f96abf050b35ffb"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "9e99d742f0b23e5df2b1e397b88d4f3579ada66ced2da1509b3a33bc090ba1bf"
   },
   {
     "slug": "poster-information-hierarchy-by-s8wxu9",
@@ -662,8 +662,8 @@
     "category": "image",
     "caseCount": 3,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "de5bd87f4c670ecdf0f159433720dff8de358b266ee16b3ff3ba8dd343fe94ff"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "33fa8f36709252cd07780687fa6ec3337fd737c8ded2e36f4ed96aff4c52c844"
   },
   {
     "slug": "poster-information-hierarchy-by-v2wqfs",
@@ -671,8 +671,8 @@
     "category": "image",
     "caseCount": 6,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "1ba5a7fcf19c0df8b19f904f1a6338669783004d9dd1c70fbb6904008f995819"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "bb9e5e4c2e335e788b652c80ad63a1481d99d1bfd864f06bc27897bf87c19a67"
   },
   {
     "slug": "pov-vlog-presence",
@@ -680,8 +680,8 @@
     "category": "video",
     "caseCount": 107,
     "creatorCount": 57,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "036ab513c979e82e4d7da803ebe9cc3b9f5a143eb61ec90b33813ed12d09668e"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "16786c087bae9d06017e60348f9b16452542f0409dab315d5de124d99cda9566"
   },
   {
     "slug": "pov-vlog-presence-by-1d090cw",
@@ -689,8 +689,8 @@
     "category": "video",
     "caseCount": 4,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "1f06f0f2a8d76ed80567c148f3a5ea7a0a9f4bd5ee50b244ee74a9881eba2b6c"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "9bc68cc710d471acb211928416570d571c2b177996281460d752fbbf039332fd"
   },
   {
     "slug": "pov-vlog-presence-by-1en62on",
@@ -698,8 +698,8 @@
     "category": "video",
     "caseCount": 3,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "6164020bc4c129a1bc50c3da698700f9df145d3a1b87b3a2b41ad2dab3084685"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "1546e537bad613fabafddde07d2d75d217088ca4601d20be4a78909d2242ffc0"
   },
   {
     "slug": "pov-vlog-presence-by-1jqwyww",
@@ -707,8 +707,8 @@
     "category": "video",
     "caseCount": 5,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "01b9c6666d7401627954d9984f47c9cb1aef47d36cb2fd1048c24c37c1d1e387"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "475c091d4611c0c25d82e20ef70f5e62dd2cf56784da19d6956c8b9921ee7eec"
   },
   {
     "slug": "pov-vlog-presence-by-1sduwzc",
@@ -716,8 +716,8 @@
     "category": "video",
     "caseCount": 6,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "7e77e94f996676bba214db19bca1b83960b3461263c72cc8fa30767a73ea244d"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "74c61a217811838258b773c748a81aaae97d0b6aafc590281a19f782512019ad"
   },
   {
     "slug": "pov-vlog-presence-by-1wr1qau",
@@ -725,8 +725,8 @@
     "category": "video",
     "caseCount": 3,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "4c4ed9baf825bf259954276f5ce2914e44c037493823fd323f73a9b26aaf60a6"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "c462c41d119fe31cb37e7d7e04dbb8dfe3f1f1c316d7e727368f1beefa67e239"
   },
   {
     "slug": "pov-vlog-presence-by-1yyrk1e",
@@ -734,8 +734,8 @@
     "category": "video",
     "caseCount": 5,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "1185e536efb8734c66c684e7366cd667a1218339b260b736f496e46ae7e47156"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "82637f03a8de7bb5517bde75755ac4c251f3d7ca19f8af61771e8837ae206271"
   },
   {
     "slug": "pov-vlog-presence-by-2zdsi5",
@@ -743,8 +743,8 @@
     "category": "video",
     "caseCount": 3,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "76c894f4b54a01a1c5b7d33eaacebde9351295937b3e28052d0eb54ce50930e2"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "7d321ea5622bced92e7532e0e057c5953357728fe830a794688b9a5c776dd75b"
   },
   {
     "slug": "pov-vlog-presence-by-e2fac1",
@@ -752,8 +752,8 @@
     "category": "video",
     "caseCount": 7,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "bdaf08391d6e3b10eef7fec9593550588e66a49884d47d76497102394c190e0c"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "b152449705eb08a1fa0f0242242131307f759fb98637387d3e3e1f793e087ee6"
   },
   {
     "slug": "pov-vlog-presence-by-ewg9kn",
@@ -761,8 +761,8 @@
     "category": "video",
     "caseCount": 3,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "18c63ec821a4d3430a49d5a80e349905361bb0805f5d1d869057d0d1ae52d3bb"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "bfdf2ab00098153e1e9c257e1497ac4f47d2003e5f1b427ed68e5ce2bc1e45ea"
   },
   {
     "slug": "pov-vlog-presence-by-ha1tt9",
@@ -770,8 +770,8 @@
     "category": "video",
     "caseCount": 4,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "154442436836cb73b07c2b6edb85fb43a7ddb43563caa895f1e7cf337f504abc"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "04bcde3295f8fb0e4adec2968b3435b93b7c46e2c9b89eccf32f6243fd3e230e"
   },
   {
     "slug": "pov-vlog-presence-by-v2wqfs",
@@ -779,8 +779,8 @@
     "category": "video",
     "caseCount": 3,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "6c888c64a5824fb1d14b5a5b86f8a30e2863ca7aa7fde49517e6ec0f3165d990"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "5f851331ee730e5af3fca01425f33a7e2ff583d53fcbc02ba57bfc379bbb69ae"
   },
   {
     "slug": "pov-vlog-presence-by-yai6a9",
@@ -788,8 +788,8 @@
     "category": "video",
     "caseCount": 3,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "eaa30edc94f73ddc522a7225eab1a47982dfbbef1fc64bd56488dd11c495bf01"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "d2411c92e14bf31dcc22d46790501ca8649f388b8405eebecf83881817a20ed2"
   },
   {
     "slug": "process-transformation-story",
@@ -797,17 +797,17 @@
     "category": "video",
     "caseCount": 42,
     "creatorCount": 38,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "b13eacadb02497da017efe12cf14c87d805935f34a3f171fc52ecbd83068baab"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "1d3aabb2de2868ef783167b284d9aef8e2f23876975bd593444073935c8b18a0"
   },
   {
     "slug": "product-ad-shot-design",
     "kind": "shared",
     "category": "video",
-    "caseCount": 74,
-    "creatorCount": 49,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "c40d2d16df12d40db6a3a3d7671aa6b8fde4ce766a48e7d004b12f78744eccf6"
+    "caseCount": 75,
+    "creatorCount": 50,
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "3d8d74cbb5d7f312fc3d884d97ef76c692d0b8cd3a34677a998ea2b983f52b1c"
   },
   {
     "slug": "product-ad-shot-design-by-1napzjr",
@@ -815,8 +815,8 @@
     "category": "video",
     "caseCount": 3,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "e037e47d7aeae7af5499ec85ff1a0d4c9cea8804453929ca3f6cb25623ba9a0b"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "fb267e3187b445f8e548fdab0ad284a6a61cef2452c3bc29310753b1b2d061e1"
   },
   {
     "slug": "product-ad-shot-design-by-1oyim0r",
@@ -824,8 +824,8 @@
     "category": "video",
     "caseCount": 3,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "5f6322399afb2cd2fc92cc89ee8bc361a39b82cc7856e28fd6b8712f14b5c5d2"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "583ae6ba700836ddd898ea04f7c2dff0fb21d66949837ca8b9a1eda3cfbdd6dd"
   },
   {
     "slug": "product-commerce-conversion-page",
@@ -833,8 +833,8 @@
     "category": "web",
     "caseCount": 30,
     "creatorCount": 19,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "8a06339d87e310d5d5bce636114c788421f984d7ce95e55988e4ea52a9234349"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "3b7794cc38b98d8993307750bb2a19bf081df7dee2495192c2803b45b31fad53"
   },
   {
     "slug": "product-studio-visual",
@@ -842,8 +842,8 @@
     "category": "image",
     "caseCount": 45,
     "creatorCount": 30,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "3d7e168e630062ccc137a3c4bad4b40c747163a4ed705e6db77e1c261c079de5"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "944781adc44c116efbd1ec47f28f93d39ec8cf246c190ebddad5f99a903d599c"
   },
   {
     "slug": "product-studio-visual-by-tp9kyk",
@@ -851,8 +851,8 @@
     "category": "image",
     "caseCount": 4,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "15b265ee99c3cde62138c1e95519cbe6efeafc6a329685986e7b0471b3ec5d03"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "8cc3fa85879b4dab6441ac7a95bc33ae522d179a1b70dab1ff3123c1925d78be"
   },
   {
     "slug": "retro-dv-home-video",
@@ -860,8 +860,8 @@
     "category": "video",
     "caseCount": 48,
     "creatorCount": 34,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "0c15c2e33a26148d89927b3420f037059832f4ac72e9ba8ff4e2e90200a6879b"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "b3dda4c23de74c54d574ea17a6218d96b790d6fe948f7ed510be610b0a0c8af6"
   },
   {
     "slug": "retro-dv-home-video-by-2zdsi5",
@@ -869,8 +869,8 @@
     "category": "video",
     "caseCount": 4,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "3930c84a4010d1b80b5bdfc76dd0b440f04b7d0935abeeb3a38060f9bcb7676f"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "0f0b04cace14d97c65211ed145c1b21d6b0a8dc13c028b968ee14af7fd7fea1e"
   },
   {
     "slug": "retro-dv-home-video-by-6moylp",
@@ -878,8 +878,8 @@
     "category": "video",
     "caseCount": 3,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "dd4d712685439c1c2383f9865305d25475bfdf239d4098d08a86d97f739fb0c0"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "e8fc4197276a845312310321cb532bed57d3459c76b2e562ff5761d2fde4a1b8"
   },
   {
     "slug": "retro-dv-home-video-by-wat8s8",
@@ -887,17 +887,26 @@
     "category": "video",
     "caseCount": 3,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "218aaf5d4dfa4977d33d33a24bb51ddeed9f6453f8c2dd2027ed0501c5db4824"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "85e5f36a3fa7196f3e0990d7b6f71cd8680900b4b836cc827c23b291728e604c"
   },
   {
     "slug": "sports-extreme-stunts",
     "kind": "shared",
     "category": "video",
-    "caseCount": 69,
-    "creatorCount": 58,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "9bdae9410979cbac438c1aa23f9b07798cebdc5ffd8961af96f6b98537f7db41"
+    "caseCount": 73,
+    "creatorCount": 61,
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "217654d14d8c55d8b8141601a546a90be435ccbb4f5d561ca05f8e3999047add"
+  },
+  {
+    "slug": "sports-extreme-stunts-by-18gc2qf",
+    "kind": "creator_method",
+    "category": "video",
+    "caseCount": 3,
+    "creatorCount": 1,
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "bee0e59f2824fb92509f956858b624927fce1b48eb6620c8db0139c180f58aa4"
   },
   {
     "slug": "sports-extreme-stunts-by-1h6taec",
@@ -905,8 +914,8 @@
     "category": "video",
     "caseCount": 4,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "1bf3dd626f4accad0c0615b18a15cf299a02fed060001eb2ea3ed9929e6d1587"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "369171ee281a04002e504336efc29255289b889c43c5c5d75e195efd0d046e38"
   },
   {
     "slug": "sports-extreme-stunts-by-fhv89v",
@@ -914,17 +923,17 @@
     "category": "video",
     "caseCount": 3,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "660d785113bec3944a1bc551ce8ab2a7977417ce9ecd73e4e72ad82bca4da8a9"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "edf57464a4ac4281296d0ee06b2625c2b96088e17013ae0c5dfd9e20286802c2"
   },
   {
     "slug": "stage-dance-music-video",
     "kind": "shared",
     "category": "video",
-    "caseCount": 11,
-    "creatorCount": 9,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "c112c70cfa577a72e8e60398a8e76d6ab5e0bde44e7bea98aba3995f32121f3c"
+    "caseCount": 12,
+    "creatorCount": 10,
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "5da3d72aec8e8f2fb8d44445bbc73c962fc2f574cd2a129a6ef9f628e3e33c82"
   },
   {
     "slug": "storyboard-grid-to-video",
@@ -932,17 +941,17 @@
     "category": "video",
     "caseCount": 9,
     "creatorCount": 8,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "8a01a7ab27bc44d2fd8d62b5c530f5ed38e9b565c166929b872d2d521a505b3a"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "5f9074f80aa384ed865b08c52392c0eae47e525fee93bca13ec9550523b116e4"
   },
   {
     "slug": "travel-city-walk",
     "kind": "shared",
     "category": "video",
-    "caseCount": 76,
-    "creatorCount": 47,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "03139bf45a7112423dbb1bab1f96a4eb54cf5df23a810bdc1cb803a569306f5d"
+    "caseCount": 77,
+    "creatorCount": 48,
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "5abaada4ca98c2a69d7e957fb6594c18b2edb2e4f1dd07114370de8b8578af75"
   },
   {
     "slug": "travel-city-walk-by-1oyim0r",
@@ -950,8 +959,8 @@
     "category": "video",
     "caseCount": 4,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "d13819c1c3302e76f7aee35009c2fb7a1e903df024dac07a9b46b7de51ad757b"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "58a62e8d6e478810bffb4de3f05ede940986ca2a3a501fef103c9e6be088115e"
   },
   {
     "slug": "travel-city-walk-by-1r2e570",
@@ -959,8 +968,8 @@
     "category": "video",
     "caseCount": 4,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "dc00a9c6f7f67e927f51ef42152e3371d58ec93209d35308a44605f6f127f945"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "5924519c6ba4ce6d37f06c41155484d5b1ad1281ea6c364b6c2e9a11ad926baf"
   },
   {
     "slug": "travel-city-walk-by-1tmw5t",
@@ -968,8 +977,8 @@
     "category": "video",
     "caseCount": 3,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "d06a798f3e5e9b47bd12a8523d51cc762c18e5a897b4ff52cd359fce316c8c7f"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "5dc3641ae8b4f7228264793882ca686fabe1bcae3c101b43ccd8435c71add57c"
   },
   {
     "slug": "travel-city-walk-by-1uczxsi",
@@ -977,8 +986,8 @@
     "category": "video",
     "caseCount": 6,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "9053b62e6fd1ddd519d8a88882b064787905cf233b3f07ca47eff49c9b8d4dfb"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "7c1c482b17b332354bf3f887644d7bc62d4411fe57f042c1aeb37419609d53af"
   },
   {
     "slug": "travel-city-walk-by-ewg9kn",
@@ -986,8 +995,8 @@
     "category": "video",
     "caseCount": 3,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "67779699bf968b990c9ea27aed4726ff12e00ab3890eba44c0e199f9bb56b6fb"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "f320789ee9c24e679288c22abc318e30db88cc39e2add474aaa9d6de7c698934"
   },
   {
     "slug": "twist-comedy-skit",
@@ -995,8 +1004,8 @@
     "category": "video",
     "caseCount": 41,
     "creatorCount": 30,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "69adb9a3a96313b11b1c9e4830bc5b07c2b937b5aa71237d7368db5f25e7f1bd"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "ec07c120bee798add4dec389e552f1f1611beb786d2821250fca014ca4f60d6f"
   },
   {
     "slug": "twist-comedy-skit-by-1en62on",
@@ -1004,8 +1013,8 @@
     "category": "video",
     "caseCount": 4,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "e42ef126970056d3171e757f86d1fa498209fd69a13839ae4ec190d503f3aba4"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "4f48ca8355c325cf0be78408700ad5bda6bc0fb10b57bda59dcd897a09e5cc96"
   },
   {
     "slug": "vehicles-at-speed",
@@ -1013,17 +1022,17 @@
     "category": "video",
     "caseCount": 38,
     "creatorCount": 27,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "713f993263333b111270f3e44c81282fb5a22c04decfc009e5ed01dbf69a6db3"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "edc0b820cc740d38c8070cf7036f6a5fc9f21eca708b761eba570e63015da7c3"
   },
   {
     "slug": "web-3d-motion-hero",
     "kind": "shared",
     "category": "web",
-    "caseCount": 185,
-    "creatorCount": 42,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "8f4bb7ab9369672d1ca4566e1e26afc607b3f9aafc6d6714472e044a0ac07e09"
+    "caseCount": 188,
+    "creatorCount": 44,
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "0987dbf3aca414be863d6b465436e6884b8de391da26f165a7fab88155b4af78"
   },
   {
     "slug": "web-3d-motion-hero-by-197q59i",
@@ -1031,8 +1040,8 @@
     "category": "web",
     "caseCount": 14,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "290264cd08eb4fc76dda80f25450153a55b32dfa35bcf1290d48cfe353457e09"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "02c7aa2a733ac7069541f06539bd1b7b8a3b4f1199170000b01997250021678d"
   },
   {
     "slug": "web-3d-motion-hero-by-1kbs468",
@@ -1040,8 +1049,8 @@
     "category": "web",
     "caseCount": 3,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "aaa9c6fcb665e3370690cd3aa9155497165c6c32816fa023523bfc036c389522"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "85f4bd0ea155ed31207d98e7d1276f2106558e795396bcc5e6e5ea3ea152d41c"
   },
   {
     "slug": "web-3d-motion-hero-by-1srj4fh",
@@ -1049,8 +1058,8 @@
     "category": "web",
     "caseCount": 24,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "72e835dd3216551111f0efcb53f1309cc5babb686ccb7c35a3a060e0759e933a"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "ae2c515d44cc3988eb1500cc971ed66e9a0f5a8b65a99a8f439f37c1584afc77"
   },
   {
     "slug": "web-3d-motion-hero-by-aqq5ux",
@@ -1058,8 +1067,8 @@
     "category": "web",
     "caseCount": 97,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "7c42c7144651584d9125b132fdde2f82d756fd134431977b35fc4915a67aaf32"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "e96dac35cc43e5f0d522a4a83358442f245738ca6a7a70a518c4ca05449ed44d"
   },
   {
     "slug": "web-3d-motion-hero-by-em6gcu",
@@ -1067,8 +1076,8 @@
     "category": "web",
     "caseCount": 7,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "c40a745c5f30a9349b11f38682d1472e621ade6850a2a71d1cf8d11e513f869e"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "85c65457c875c57f07508242502bc3df0f87bb839a7115cc644b65e71c151ba4"
   },
   {
     "slug": "web-section-recreation-spec",
@@ -1076,8 +1085,8 @@
     "category": "web",
     "caseCount": 179,
     "creatorCount": 5,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "9e330ef314bcac397317c31310274d4446f1cb7d3bfa08f4d711332a8593dcce"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "1a5d036fa1852cba97d65ff921ea0bb0bae3f74e1650d81c4eed6dcf1b53a622"
   },
   {
     "slug": "web-section-recreation-spec-by-aqq5ux",
@@ -1085,7 +1094,7 @@
     "category": "web",
     "caseCount": 7,
     "creatorCount": 1,
-    "verifiedAt": "2026-12-09T21:40:25.796Z",
-    "packageSha256": "04b8ba67742c018b6515dc86d9a412a43cabf567db3d7745b1101baf0d6e9901"
+    "verifiedAt": "2026-12-14T21:40:29.505Z",
+    "packageSha256": "18ecf46e4b1f58c3d3691f6691fda78c563584f4440a1057a460cf640cf85470"
   }
 ]
